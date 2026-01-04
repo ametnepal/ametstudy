@@ -1,0 +1,12 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@import 'tailwindcss/screens';
+
+:root {
+  --primary-color: #BD222A
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
