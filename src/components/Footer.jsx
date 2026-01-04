@@ -3,6 +3,7 @@ import { logo } from "../assets/assets";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faFacebookF, faInstagram, faLinkedin, faXTwitter } from "@fortawesome/free-brands-svg-icons";
+import { memo } from "react";
 
 const Footer = () => {
     const currentYear = new Date().getFullYear();
@@ -65,7 +66,7 @@ const Footer = () => {
                                     href={social.url}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="p-2 transition-colors duration-300 bg-gray-800 rounded-full hover:bg-primary-color"
+                                    className="flex items-center justify-center w-10 h-10 transition-colors duration-300 bg-gray-800 rounded-full hover:bg-primary-color"
                                     aria-label={social.label}
                                 >
                                     {social.icon}
@@ -233,4 +234,4 @@ const Footer = () => {
     );
 };
 
-export default Footer;
+export default memo(Footer);

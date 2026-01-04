@@ -1,0 +1,60 @@
+import { memo } from "react";
+import { Link, useLocation } from "react-router-dom";
+
+const Hero = ({ heading, subheading, backgroundImage }) => {
+    const { pathname } = useLocation();
+    const toWordFormat = word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
+    const pathParts = pathname.split('/').filter(part => part);
+    const formattedParts = pathParts.map(part => toWordFormat(part.replace(/-/g, ' ')));
+    const breadcrumbs = [
+        { label: "Home", to: "/" },
+        formattedParts[0] && {
+            label: formattedParts[0],
+            to: formattedParts[1] ? `/${pathParts[0]}` : null
+        },
+        formattedParts[1] && {
+            label: formattedParts[1],
+            to: formattedParts[2] ? `/${pathParts.slice(0, 2).join("/")}` : null
+        },
+        formattedParts[2] && {
+            label: formattedParts[2],
+            to: null,
+            active: true
+        }
+    ].filter(Boolean);
+    
+    return (
+        <div 
+            className="relative flex items-center justify-center h-screen bg-blue-100"
+            style={{ backgroundImage: `url(${backgroundImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
+        >
+            <div className="absolute inset-0 min-h-screen bg-primary-color" style={{opacity: backgroundImage ? "0.9" : "1"}}></div>
+            <div className="z-10 flex flex-col items-center max-w-4xl gap-5 text-center text-white">
+                <h1 className="text-3xl font-semibold leading-tight md:text-5xl lg:text-5xl">{heading}</h1>
+                {subheading && <h3 className="text-2xl font-semibold">{subheading}</h3>}
+                <nav className="flex items-center gap-2 text-xs cursor-default md:text-sm">
+                    {breadcrumbs.map((crumb, index) => (
+                        <span key={index} className="flex items-center gap-2">
+                            {crumb.to ? (
+                                <Link
+                                    to={crumb.to}
+                                    className="underline cursor-pointer hover:no-underline"
+                                >
+                                    {crumb.label}
+                                </Link>
+                            ) : (
+                                <span className={crumb.active ? "text-(--secondary-color)" : ""}>
+                                    {crumb.label}
+                                </span>
+                            )}
+
+                            {index < breadcrumbs.length - 1 && <span>/</span>}
+                        </span>
+                    ))}
+                </nav>
+            </div>
+        </div>
+    )
+}
+
+export default memo(Hero);

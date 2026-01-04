@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { logo } from "../assets/assets";
 import { ChevronDown, Menu, X } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, memo } from "react";
 
 const NavBar = () => {
     const [activeDropdown, setActiveDropdown] = useState(null);
@@ -94,7 +94,7 @@ const NavBar = () => {
     ]
 
     return (
-        <nav className="relative flex items-center justify-between px-4 py-4 font-normal border sm:px-5 xl:px-20 lg:py-5">
+        <nav className="fixed top-0 z-20 flex items-center justify-between min-w-full px-4 py-4 font-normal bg-white border md:sticky sm:px-5 xl:px-20 lg:py-5">
             
             <Link to="/"><img src={logo} alt="AMET Study" className="w-28 lg:w-35" /></Link>
             
@@ -254,4 +254,4 @@ const NavBar = () => {
     )
 }
 
-export default NavBar;
+export default memo(NavBar);
