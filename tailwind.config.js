@@ -8,7 +8,8 @@ export default {
     extend: {
       colors: {
         'primary-color': '#BC232B',
-        'secondary-color': '#1B1B1F'
+        'secondary-color': '#1B1B1F',
+        'dark-section': '#F5F5F7',
       },
     },
     screens: {
