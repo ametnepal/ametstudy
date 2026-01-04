@@ -131,18 +131,21 @@ const Home = () => {
             </section>
 
             <section 
-                className="w-full py-8 md:py-12 lg:py-16"
+                className="relative w-full py-8 md:py-12 lg:py-16"
                 style={{ 
                     backgroundImage: `url(${homeAssets.operating_countries_background})`, 
                     backgroundSize: 'cover', 
-                    backgroundPosition: 'center' 
+                    backgroundPosition: 'center',
+                    backgroundRepeat: 'no-repeat',
+                    backgroundAttachment: 'fixed'
                 }}
             >
+                <div className="absolute top-0 w-full h-full bg-black/50"></div>
                 <div className="max-w-full px-4 py-8 mx-auto sm:max-w-2xl md:max-w-4xl lg:max-w-6xl sm:px-6 md:px-8 md:py-10">
                     <div className="flex flex-col items-center justify-between md:flex-row">
-                        <section className="w-full mb-8 md:w-2/3 md:mb-0 md:mr-8">
+                        <section className="z-10 w-full mb-8 md:w-2/3 md:mb-0 md:mr-8">
                             <h1 className="mb-4 text-3xl font-bold text-white sm:text-4xl md:text-5xl">
-                                Our Service Destinations
+                                Our Service <br /><span className="text-primary-color">Destinations</span>
                             </h1>
 
                             <h2 className="mb-6 text-lg font-semibold text-white sm:mb-8 sm:text-xl md:text-2xl">
@@ -176,7 +179,7 @@ const Home = () => {
                         <img 
                             src={homeAssets.operating_countries} 
                             alt="Operating Countries" 
-                            className="w-full max-w-xs mt-6 sm:max-w-sm md:max-w-md lg:max-w-lg md:w-1/3 md:mt-0 md:ml-4 lg:ml-8" 
+                            className="w-full max-w-xs mt-6 drop-shadow-lg sm:max-w-sm md:max-w-md lg:max-w-lg md:w-1/3 md:mt-0 md:ml-4 lg:ml-8" 
                         />
                     </div>
                 </div>
