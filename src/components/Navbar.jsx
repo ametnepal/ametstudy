@@ -94,7 +94,7 @@ const NavBar = () => {
     ]
 
     return (
-        <nav className="fixed top-0 z-20 flex items-center justify-between min-w-full px-4 py-4 font-normal bg-white border md:sticky sm:px-5 xl:px-20 lg:py-5">
+        <nav className="fixed top-0 z-20 flex items-center justify-between min-w-full px-4 py-4 font-normal bg-white border shadow-md md:sticky sm:px-5 xl:px-20 lg:py-5">
             
             <Link to="/"><img src={logos.amet_logo} alt="AMET Study" className="w-28 lg:w-35" /></Link>
             
@@ -124,7 +124,7 @@ const NavBar = () => {
 
                                 {item.items && activeDropdown === item.name && (
                                     <div 
-                                        className="absolute top-full left-0 mt-2 bg-white shadow-lg rounded-md min-w-[220px] z-50 border border-gray-100 animate-fadeIn"
+                                        className="absolute top-full left-0 mt-2 bg-white shadow-lg rounded-sm min-w-[220px] z-50 border border-gray-100 animate-fadeIn"
                                         onMouseEnter={() => {
                                             if (closeTimeout) {
                                                 clearTimeout(closeTimeout);
