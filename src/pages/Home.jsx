@@ -418,7 +418,7 @@ const Home = () => {
                 </div>
             </section>
 
-            <section className="w-full py-12 bg-white md:py-16">
+            <section className="w-full py-12 bg-dark-section md:py-16">
                 <div className="container max-w-6xl px-4 mx-auto">
                     <PrimaryHeading text={"Contact Us"} className="mb-16" />
                     <div className="flex flex-col gap-8 lg:flex-row md:gap-12">
