@@ -140,7 +140,7 @@ const Home = () => {
                     backgroundAttachment: 'fixed'
                 }}
             >
-                <div className="absolute top-0 w-full h-full bg-black/50"></div>
+                <div className="absolute top-0 w-full h-full bg-black/40"></div>
                 <div className="max-w-full px-4 py-8 mx-auto sm:max-w-2xl md:max-w-4xl lg:max-w-6xl sm:px-6 md:px-8 md:py-10">
                     <div className="flex flex-col items-center justify-between md:flex-row">
                         <section className="z-10 w-full mb-8 md:w-2/3 md:mb-0 md:mr-8">
