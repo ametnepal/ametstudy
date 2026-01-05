@@ -1,9 +1,13 @@
 import { Link } from "react-router-dom";
-import { homeAssets } from "../assets/assets";
-import Hero from "../components/Hero";
+import { homeAssets, logos } from "../assets/assets";
 import PrimaryHeading from "../components/PrimaryHeading";
 import CountUp from "react-countup";
 import ServiceCard from "../components/ServiceCard";
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay, Pagination } from "swiper/modules";
+import 'swiper/css';
+import 'swiper/css/pagination';
+import 'swiper/css/autoplay';
 
 const Home = () => {
     const stats = [
@@ -30,9 +34,61 @@ const Home = () => {
             image: homeAssets.visa_assistance,
         },
         {
-            title: "Pre-Departure Briefings",
+            title: "Test Preparation",
             description: "Comprehensive guidance and preparation for your journey abroad.",
             image: homeAssets.pre_departure_briefing,
+        }
+    ]
+
+    const benefits = [
+        "Free Initial Consultation",
+        "End-to-End Support", 
+        "30+ Years Experience",
+        "95% Visa Success Rate",
+        "100+ University Partners",
+        "Post-Arrival Support"
+    ]
+
+    const universities = [
+        {
+            name: 'Bond University',
+            logo: logos.bond_logo,
+            url: 'https://www.bond.edu.au/'
+        },
+        {
+            name: 'AEAS Australia',
+            logo: logos.aeas_logo,
+            url: 'https://www.aeas.com.au/'
+        },
+        {
+            name: 'University of Queensland',
+            logo: logos.university_of_queensland_logo,
+            url: 'https://www.uq.edu.au/'
+        },
+        {
+            name: 'RMIT University',
+            logo: logos.RMIT_logo,
+            url: 'https://www.rmit.edu.au/'
+        },
+        {
+            name: 'Queensland University of Technology',
+            logo: logos.qut_logo,
+            url: 'https://www.qut.edu.au/'
+        },
+        {
+            name: 'Griffith University',
+            logo: logos.griffith_logo,
+            url: 'https://www.griffith.edu.au/'
+        },
+        {
+            name: 'Southern Cross University',
+            logo: logos.southern_cross_logo,
+            url: 'https://www.scu.edu.au/'
+        },
+        {
+            name: 'Australian Catholic University',
+            logo: logos.acu_logo,
+            url: 'https://www.acu.edu.au/'
         }
     ]
 
@@ -181,6 +237,111 @@ const Home = () => {
                             alt="Operating Countries" 
                             className="w-full max-w-xs mt-6 drop-shadow-lg sm:max-w-sm md:max-w-md lg:max-w-lg md:w-1/3 md:mt-0 md:ml-4 lg:ml-8" 
                         />
+                    </div>
+                </div>
+            </section>
+
+            <section className="w-full py-12 bg-white md:py-16 lg:py-20">
+                <div className="container px-4 mx-auto">
+                    <div className="mb-10 text-center md:mb-14 lg:mb-16">
+                        <PrimaryHeading text="Why Choose AMET?" />
+                        <p className="max-w-3xl mx-auto text-gray-600 text-md md:text-lg">
+                            We stand out with our commitment to student success and comprehensive support system
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 md:gap-6">
+                        {benefits.map((benefit, index) => (
+                            <div 
+                                key={index}
+                                className="p-5 transition-shadow duration-300 bg-white rounded-lg shadow-sm md:p-6 hover:shadow-md"
+                            >
+                                <div className="flex items-center">
+                                    <div className="flex items-center justify-center flex-shrink-0 w-10 h-10 mr-4 text-lg font-bold text-white rounded-full bg-primary-color">
+                                        {index + 1}
+                                    </div>
+                                    
+                                    <h3 className="text-lg font-semibold text-gray-900 md:text-xl">
+                                        {benefit}
+                                    </h3>
+                                </div>
+                                
+                                <div className="pt-4 mt-4 border-t border-gray-100">
+                                    <p className="text-sm text-gray-600">
+                                        Our commitment to providing exceptional service and support
+                                    </p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            <section className="w-full py-10 bg-dark-section md:py-14 lg:py-16">
+                <div className="container px-5">
+                    <PrimaryHeading text="Our Key University Partners" className="mb-6 text-center md:mb-10" />
+                    <div>
+                        <Swiper
+                            modules={[Autoplay]}
+                            spaceBetween={24}
+                            slidesPerView={1}
+                            centeredSlides={false}
+                            loop={true}
+                            autoplay={{
+                                delay: 3000,
+                                disableOnInteraction: false,
+                                pauseOnMouseEnter: false,
+                            }}
+                            breakpoints={{
+                                640: {
+                                    slidesPerView: 2,
+                                    centeredSlides: false,
+                                    spaceBetween: 16,
+                                },
+                                768: {
+                                    slidesPerView: 3,
+                                    centeredSlides: false,
+                                    spaceBetween: 20,
+                                },
+                                1024: {
+                                    slidesPerView: 4,
+                                    centeredSlides: false,
+                                    spaceBetween: 24,
+                                },
+                                1280: {
+                                    slidesPerView: 5,
+                                    centeredSlides: true,
+                                    spaceBetween: 24,
+                                },
+                            }}
+                            speed={500}
+                            grabCursor={true}
+                            className="mySwiper"
+                        >
+                            {
+                                universities.map((university, index) => (
+                                    <SwiperSlide key={index} className="flex items-center justify-center p-4 transition-colors duration-300 bg-white border border-gray-200 rounded-lg hover:border-primary-color">
+                                        <a
+                                            href={university.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex flex-col items-center justify-center w-full h-full p-4 space-y-3"
+                                        >
+                                            <div className="flex items-center justify-center w-32 h-16">
+                                                <img
+                                                    src={university.logo}
+                                                    alt={university.name}
+                                                    className="object-contain max-w-full max-h-full"
+                                                />
+                                            </div>
+                                            <span className="text-sm font-medium text-center text-gray-600">
+                                                {university.name}
+                                            </span>
+                                        </a>
+                                    </SwiperSlide>
+                                ))
+                            }
+                        </Swiper>
                     </div>
                 </div>
             </section>

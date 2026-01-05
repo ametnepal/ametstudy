@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { logo } from "../assets/assets";
+import { logos } from "../assets/assets";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { useState, useEffect, memo } from "react";
 
@@ -96,7 +96,7 @@ const NavBar = () => {
     return (
         <nav className="fixed top-0 z-20 flex items-center justify-between min-w-full px-4 py-4 font-normal bg-white border md:sticky sm:px-5 xl:px-20 lg:py-5">
             
-            <Link to="/"><img src={logo} alt="AMET Study" className="w-28 lg:w-35" /></Link>
+            <Link to="/"><img src={logos.amet_logo} alt="AMET Study" className="w-28 lg:w-35" /></Link>
             
             <div className="items-center hidden gap-10 lg:flex">
                 <ul className="relative flex gap-8 xl:gap-10">
@@ -174,7 +174,7 @@ const NavBar = () => {
                 ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}
             `}>
                 <div className="flex items-center justify-between p-4 border-b">
-                    <Link to="/"><img src={logo} alt="AMET Study" className="w-28" /></Link>
+                    <Link to="/"><img src={logos.amet_logo} alt="AMET Study" className="w-28" /></Link>
                     <button 
                         onClick={toggleMobileMenu}
                         className="p-2"

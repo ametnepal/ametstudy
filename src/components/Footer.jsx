@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { logo } from "../assets/assets";
+import { logos } from "../assets/assets";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faFacebookF, faInstagram, faLinkedin, faXTwitter } from "@fortawesome/free-brands-svg-icons";
@@ -51,7 +51,7 @@ const Footer = () => {
                     <div className="space-y-4">
                         <div className="flex items-center">
                             <img 
-                                src={logo} 
+                                src={logos.amet_logo} 
                                 alt="AMET Study" 
                                 className="w-auto h-12" 
                             />
