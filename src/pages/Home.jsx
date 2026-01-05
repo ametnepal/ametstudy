@@ -4,10 +4,11 @@ import PrimaryHeading from "../components/PrimaryHeading";
 import CountUp from "react-countup";
 import ServiceCard from "../components/ServiceCard";
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay, Pagination } from "swiper/modules";
+import { Autoplay } from "swiper/modules";
 import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/autoplay';
+import { Mail, MapPin, Phone } from "lucide-react";
 
 const Home = () => {
     const stats = [
@@ -131,7 +132,7 @@ const Home = () => {
                         Start Your Journey with AMET Today!
                     </h3>
                     <button className="mt-5">
-                        <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium bg-yellow-500 rounded-md hover:opacity-80 text-secondary-color">
+                        <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium bg-yellow-500 rounded-sm hover:opacity-80 text-secondary-color">
                             Book A Free Consultation
                         </Link>
                     </button>
@@ -214,12 +215,11 @@ const Home = () => {
                         {
                             howItWorksSteps.map((step) => (
                                 <div key={step.step} className="p-6 py-16 transition-colors duration-200 border border-gray-200 bg-accent-color hover:border-primary-color">
-                                    {/* Step Number */}
+
                                     <div className="mb-4 font-bold text-center text-white text-7xl">
                                         {step.step}
                                     </div>
                                     
-                                    {/* Title & Description */}
                                     <h3 className="mb-3 text-lg font-bold text-center text-secondary-colro">
                                         {step.title}
                                     </h3>
@@ -238,7 +238,7 @@ const Home = () => {
                         <p className="max-w-2xl mx-auto mb-6 text-gray-600">
                             Take the first step towards your study abroad dreams. Book a free consultation with our experts today.
                         </p>
-                        <button className="px-8 py-3 font-medium transition-colors duration-300 rounded-lg text-secondary-color bg-accent-color">
+                        <button className="px-8 py-3 font-medium transition-colors duration-300 rounded-sm text-secondary-color bg-accent-color">
                             Book a Free Consultation
                         </button>
                     </div>
@@ -289,7 +289,7 @@ const Home = () => {
                                     <img src={homeAssets.srilanka_flag} alt="Sri Lanka" className="h-3 mr-2 sm:h-4" />Sri Lanka
                                 </li>
                             </ul>
-                            <button className="px-6 py-3 mt-10 transition duration-300 rounded-lg text-secondary-color bg-accent-color">
+                            <button className="px-6 py-3 mt-10 transition duration-300 rounded-sm text-secondary-color bg-accent-color">
                                 <Link to="/book-meeting" className="text-lg font-medium">
                                     Book A Free Consultation
                                 </Link>
@@ -307,12 +307,7 @@ const Home = () => {
 
             <section className="w-full py-12 md:py-16 lg:py-20">
                 <div className="container px-4 mx-auto">
-                    <div className="mb-10 text-center md:mb-14 lg:mb-16">
-                        <PrimaryHeading text="Why Choose AMET?" />
-                        {/* <p className="max-w-3xl mx-auto text-gray-600 text-md md:text-lg">
-                            We stand out with our commitment to student success and comprehensive support system
-                        </p> */}
-                    </div>
+                    <PrimaryHeading text="Why Choose AMET?" />
 
                     <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 md:gap-6">
                         {benefits.map((benefit, index) => (
@@ -419,6 +414,96 @@ const Home = () => {
                                 ))
                             }
                         </Swiper>
+                    </div>
+                </div>
+            </section>
+
+            <section className="w-full py-12 bg-white md:py-16">
+                <div className="container max-w-6xl px-4 mx-auto">
+                    <PrimaryHeading text={"Contact Us"} className="mb-16" />
+                    <div className="flex flex-col gap-8 lg:flex-row md:gap-12">
+                        <div className="w-full lg:w-1/2">
+                            <div className="h-full overflow-hidden bg-gray-100">
+                                <div className="flex items-center justify-center h-full bg-gradient-to-br from-gray-200 to-gray-300">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.9258318695993!2d85.33294637517047!3d27.688687126314694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a55f67d60d%3A0xb02d8662cf45e32f!2sAMET%20Education%20%26%20Migration%20-%20Nepal!5e0!3m2!1sen!2snp!4v1767620806584!5m2!1sen!2snp"
+                                        width="100%"
+                                        height="100%"
+                                        style={{ border: 0 }}
+                                        allowFullScreen
+                                        loading="lazy"
+                                        referrerPolicy="no-referrer-when-downgrade"
+                                        className="min-h-[300px] md:min-h-[400px]"
+                                        title="AMET Study Location"
+                                    ></iframe>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="w-full lg:w-1/2">
+                            <div className="h-full bg-gray-50 rounded-2xl md:p-8">
+                                <h2 className="mb-6 text-2xl font-semibold text-gray-900 md:text-3xl">
+                                    Send us a Message
+                                </h2>
+                                
+                                <form className="space-y-6">
+                                    <div>
+                                        <input
+                                            type="text"
+                                            placeholder="Your Name"
+                                            className="w-full px-4 py-3 bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-color"
+                                            required
+                                        />
+                                    </div>
+                                    
+                                    <div>
+                                        <input
+                                            type="email"
+                                            placeholder="Email Address"
+                                            className="w-full px-4 py-3 bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-color"
+                                            required
+                                        />
+                                    </div>
+                                    
+                                    <div>
+                                        <textarea
+                                            rows={4}
+                                            placeholder="Your Message"
+                                            className="w-full px-4 py-3 bg-white border border-gray-300 resize-none focus:outline-none focus:ring-2 focus:ring-primary-color"
+                                            required
+                                        ></textarea>
+                                    </div>
+                                    
+                                    <button
+                                        type="submit"
+                                        className="w-full py-3.5 bg-primary-color text-white font-bold rounded-sm hover:bg-red-700 transition-colors duration-300"
+                                    >
+                                        Send Message
+                                    </button>
+                                </form>
+                                
+                                <div className="pt-8 mt-8 border-t border-gray-200">
+                                    <p className="mb-4 text-gray-600">Or contact us directly:</p>
+                                    <div className="flex flex-wrap gap-4">
+                                        <p className="flex items-center gap-2 text-gray-700">
+                                            <MapPin size={24} className="text-primary-color" />
+                                            New Baneshwor Chowk,
+                                            (Level 4, Global IME Building)
+                                            Kathmandu,
+                                            Nepal
+                                        </p>
+                                        <a href="+977-1-4580660" className="flex items-center gap-2 text-gray-700 hover:text-primary-color">
+                                            <Phone size={18} className="text-primary-color" />
+                                            +977-9855053942 | +977-1-4580660
+                                        </a>
+                                        <a href="mailto:info@ametstudy.com" className="flex items-center gap-2 text-gray-700 hover:text-primary-color">
+                                            <Mail size={18} className="text-primary-color" />
+                                            nepal@amet.com.au
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
