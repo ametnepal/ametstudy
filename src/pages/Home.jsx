@@ -92,6 +92,24 @@ const Home = () => {
         }
     ]
 
+    const howItWorksSteps = [
+        {
+            step: 1,
+            title: "Book a Consultation",
+            description: "Contact AMET for a free initial consultation to discuss your study abroad goals."
+        },
+        {
+            step: 2,
+            title: "Commence Application",
+            description: "Lodge your application with expert assistance from AMET counsellors and start your visa process."
+        },
+        {
+            step: 3,
+            title: "Verification Process",
+            description: "Students from Level 2 and Level 3 countries will undergo GST - Genuine Student Test check."
+        }
+    ]
+
     return (
         <div>
             <section 
@@ -186,6 +204,47 @@ const Home = () => {
                 </div>
             </section>
 
+            <section className="w-full py-12 md:py-16">
+                <div className="container max-w-6xl px-4 mx-auto">
+                    <div className="mb-10 text-center md:mb-12">
+                        <PrimaryHeading text="How It Works" />
+                    </div>
+                    
+                    <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+                        {
+                            howItWorksSteps.map((step) => (
+                                <div key={step.step} className="p-6 py-16 transition-colors duration-200 border border-gray-200 bg-accent-color hover:border-primary-color">
+                                    {/* Step Number */}
+                                    <div className="mb-4 font-bold text-center text-white text-7xl">
+                                        {step.step}
+                                    </div>
+                                    
+                                    {/* Title & Description */}
+                                    <h3 className="mb-3 text-lg font-bold text-center text-secondary-colro">
+                                        {step.title}
+                                    </h3>
+                                    <p className="text-sm text-center text-secondary-color">
+                                        {step.description}
+                                    </p>
+                                </div>
+                            ))
+                        }
+                    </div>
+
+                    <div className="py-10 text-center md:py-12">
+                        <h3 className="mb-4 text-xl font-bold text-gray-900 md:text-2xl">
+                            Ready to Start Your Journey?
+                        </h3>
+                        <p className="max-w-2xl mx-auto mb-6 text-gray-600">
+                            Take the first step towards your study abroad dreams. Book a free consultation with our experts today.
+                        </p>
+                        <button className="px-8 py-3 font-medium transition-colors duration-300 rounded-lg text-secondary-color bg-accent-color">
+                            Book a Free Consultation
+                        </button>
+                    </div>
+                </div>
+            </section>
+
             <section 
                 className="relative w-full py-8 md:py-12 lg:py-16"
                 style={{ 
@@ -230,6 +289,11 @@ const Home = () => {
                                     <img src={homeAssets.srilanka_flag} alt="Sri Lanka" className="h-3 mr-2 sm:h-4" />Sri Lanka
                                 </li>
                             </ul>
+                            <button className="px-6 py-3 mt-10 transition duration-300 rounded-lg text-secondary-color bg-accent-color">
+                                <Link to="/book-meeting" className="text-lg font-medium">
+                                    Book A Free Consultation
+                                </Link>
+                            </button>
                         </section>
                         
                         <img 
@@ -241,20 +305,20 @@ const Home = () => {
                 </div>
             </section>
 
-            <section className="w-full py-12 bg-white md:py-16 lg:py-20">
+            <section className="w-full py-12 md:py-16 lg:py-20">
                 <div className="container px-4 mx-auto">
                     <div className="mb-10 text-center md:mb-14 lg:mb-16">
                         <PrimaryHeading text="Why Choose AMET?" />
-                        <p className="max-w-3xl mx-auto text-gray-600 text-md md:text-lg">
+                        {/* <p className="max-w-3xl mx-auto text-gray-600 text-md md:text-lg">
                             We stand out with our commitment to student success and comprehensive support system
-                        </p>
+                        </p> */}
                     </div>
 
                     <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 md:gap-6">
                         {benefits.map((benefit, index) => (
                             <div 
                                 key={index}
-                                className="p-5 transition-shadow duration-300 bg-white rounded-lg shadow-sm md:p-6 hover:shadow-md"
+                                className="p-5 transition-shadow duration-300 bg-white shadow-sm md:p-6 hover:shadow-md"
                             >
                                 <div className="flex items-center">
                                     <div className="flex items-center justify-center flex-shrink-0 w-10 h-10 mr-4 text-lg font-bold text-white rounded-full bg-primary-color">
@@ -320,7 +384,7 @@ const Home = () => {
                         >
                             {
                                 universities.map((university, index) => (
-                                    <SwiperSlide key={index} className="flex items-center justify-center p-4 transition-colors duration-300 bg-white border border-gray-200 rounded-lg hover:border-primary-color">
+                                    <SwiperSlide key={index} className="flex items-center justify-center p-4 transition-colors duration-300 bg-white border border-gray-200 hover:border-primary-color">
                                         <a
                                             href={university.url}
                                             target="_blank"

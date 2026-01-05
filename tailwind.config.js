@@ -9,6 +9,7 @@ export default {
       colors: {
         'primary-color': '#BC232B',
         'secondary-color': '#1B1B1F',
+        'accent-color': '#FFA500',
         'dark-section': '#F5F5F7',
       },
     },

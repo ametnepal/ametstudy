@@ -2,7 +2,7 @@ const ServiceCard = ({ service, index }) => {
     return (
         <div 
             key={index}
-            className="relative overflow-hidden cursor-pointer h-[300px] group md:h-[450px] rounded-xl"
+            className="relative overflow-hidden cursor-pointer h-[300px] group md:h-[450px] "
         >
             <div className="absolute inset-0">
                 <img 
