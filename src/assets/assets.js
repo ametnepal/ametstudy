@@ -22,6 +22,15 @@ import RMIT_logo from './Logos/RMIT_logo.png';
 import southern_cross_logo from './Logos/southern_cross_logo.png';
 import university_of_queensland_logo from './Logos/university_of_queensland_logo.png';
 
+import deakin_certificate from './Certificates/deakin_certificate.jpeg';
+import griffith_certificate from './Certificates/griffith_certificate.jpeg';
+import rmit_certificate from './Certificates/rmit_certificate.jpeg';
+import rmit_certificate_2 from './Certificates/rmit_certificate_2.jpeg';
+import rmit_certificate_3 from './Certificates/rmit_certificate_3.jpeg';
+import university_of_queensland_certificate from './Certificates/university_of_queensland_certificate.jpeg';
+import university_of_tasmania_certificate from './Certificates/university_of_tasmania_certificate.jpeg';
+import unsw_certificate from './Certificates/unsw_certificate.jpeg';
+ 
 const homeAssets = {
   home_hero,
   application_assistance,
@@ -49,7 +58,19 @@ const logos = {
   university_of_queensland_logo
 }
 
+const certificates = [
+  deakin_certificate,
+  griffith_certificate,
+  rmit_certificate,
+  rmit_certificate_2,
+  rmit_certificate_3,
+  university_of_queensland_certificate,
+  university_of_tasmania_certificate,
+  unsw_certificate
+]
+
 export {
   homeAssets,
-  logos
+  logos,
+  certificates
 };

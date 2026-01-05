@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { homeAssets, logos } from "../assets/assets";
+import { certificates, homeAssets, logos } from "../assets/assets";
 import PrimaryHeading from "../components/PrimaryHeading";
 import CountUp from "react-countup";
 import ServiceCard from "../components/ServiceCard";
@@ -341,7 +341,20 @@ const Home = () => {
                 </div>
             </section>
 
-            <section className="w-full py-10 bg-dark-section md:py-14 lg:py-16">
+            <section className="w-full bg-dark-section md:py-14 lg:py-16">
+                <div className="container max-w-6xl py-10 mx-auto md:py-0">
+                    <PrimaryHeading text="Award Winning Agency" className="text-center mb-14 md:mb-10" />
+                    <div className="grid grid-cols-2 gap-4 mx-5 md:grid-cols-3 lg:grid-cols-4 lg:mx-0 gap-x-10 gap-y-16">
+                        {
+                            certificates.map((certificate, index) => (
+                                <img src={certificate} key={index} className="border-2 border-primary-color" />
+                            ))
+                        }
+                    </div>
+                </div>
+            </section>
+
+            <section className="w-full py-10 md:py-14 lg:py-16">
                 <div className="container px-5">
                     <PrimaryHeading text="Our Key University Partners" className="mb-6 text-center md:mb-10" />
                     <div>
