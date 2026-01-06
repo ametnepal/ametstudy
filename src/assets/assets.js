@@ -6,6 +6,8 @@ import study_abroad_counseling from './Home/study_abroad_counseling.jpg';
 import pre_departure_briefing from './Home/pre_departure_briefing.jpg';
 import visa_assistance from './Home/visa_assistance.jpg';
 
+import contact_hero from './Contact/contact_hero.jpg';
+
 import operating_countries from './Home/operating_countries.png';
 import operating_countries_background from './Home/operating_countries_background.jpg';
 import nepal_flag from './Home/nepal_flag.png';
@@ -46,6 +48,10 @@ const homeAssets = {
   srilanka_flag,
 }
 
+const contactAssets = {
+  contact_hero
+}
+
 const logos = {
   amet_logo,
   acu_logo,
@@ -71,6 +77,7 @@ const certificates = [
 
 export {
   homeAssets,
+  contactAssets,
   logos,
   certificates
 };

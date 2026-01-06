@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { Link, useLocation } from "react-router-dom";
 
-const Hero = ({ heading, subheading, backgroundImage }) => {
+const Hero = ({ heading, subheading, backgroundImage, children }) => {
     const { pathname } = useLocation();
     const toWordFormat = word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
     const pathParts = pathname.split('/').filter(part => part);
@@ -32,6 +32,7 @@ const Hero = ({ heading, subheading, backgroundImage }) => {
             <div className="z-10 flex flex-col items-center max-w-4xl gap-5 text-center text-white">
                 <h1 className="text-3xl font-semibold leading-tight md:text-5xl lg:text-5xl">{heading}</h1>
                 {subheading && <h3 className="text-2xl font-semibold">{subheading}</h3>}
+                {children}
                 <nav className="flex items-center gap-2 text-xs cursor-default md:text-sm">
                     {breadcrumbs.map((crumb, index) => (
                         <span key={index} className="flex items-center gap-2">

@@ -1,22 +1,30 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import Hero from "../components/Hero";
 import PrimaryHeading from "../components/PrimaryHeading";
+import { contactAssets } from "../assets/assets";
+import { Link } from "react-router-dom";
 
 const Contact = () => {
     return (
         <div>
-            <Hero heading={"Contact Us"} />
+            <Hero heading={"Let’s Talk — Book Your Free Consultation"} subheading={"Not sure where to start? Book a free consultation with our team and let us help you plan your abroad journey."} backgroundImage={contactAssets.contact_hero}>
+                <button className="mt-5">
+                    <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium bg-yellow-500 rounded-sm hover:opacity-80 text-secondary-color">
+                        Book A Free Consultation
+                    </Link>
+                </button>
+            </Hero>
 
             <section className="w-full py-12 bg-dark-section md:py-16">
                 <div className="container max-w-6xl px-4 mx-auto">
                     <PrimaryHeading text={"Connect With Our Admissions & Support Team"} className="" />
-                    <p className="max-w-3xl mx-auto mb-16 text-center">Have questions about studying abroad? Our team is here to provide clear guidance, answer your queries, and help you take the next step with confidence.</p>
+                    <p className="max-w-3xl mx-auto mb-16 text-sm text-center md:text-lg">Have questions about studying abroad? Our team is here to provide clear guidance, answer your queries, and help you take the next step with confidence.</p>
                     <div className="flex flex-col gap-8 lg:flex-row md:gap-12">
                         <div className="w-full lg:w-1/2">
                             <div className="overflow-hidden bg-gray-100 h-2/3">
                                 <div className="flex items-center justify-center h-full bg-gradient-to-br from-gray-200 to-gray-300">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.9258318695993!2d85.33294637517047!3d27.688687126314694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a55f67d60d%3A0xb02d8662cf45e32f!2sAMET%20Education%20%26%20Migration%20-%20Nepal!5e0!3m2!1sen!2snp!4v1767620806584!5m2!1sen!2snp"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.9258318695993!2d85.33294637517047!3d27.688687126314694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a55f67d60d%3A0xb02d8662cf45e32f!2sAMET%20Education%20%26%20Migration%20-%20Nepal!5e0!3m2!1sen!2snp!4v1767674250443!5m2!1sen!2snp"
                                         width="100%"
                                         height="100%"
                                         style={{ border: 0 }}
@@ -118,7 +126,7 @@ const Contact = () => {
                                     <p className="mb-4 text-gray-600">Or contact us directly:</p>
                                     <div className="flex flex-wrap gap-4">
                                         <p className="flex items-center gap-2 font-normal text-gray-700">
-                                            <MapPin size={24} className="text-primary-color" />
+                                            <MapPin size={28} className="text-primary-color" />
                                             New Baneshwor Chowk,
                                             (Level 4, Global IME Building)
                                             Kathmandu (44600),
