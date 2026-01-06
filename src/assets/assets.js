@@ -8,6 +8,22 @@ import visa_assistance from './Home/visa_assistance.jpg';
 
 import contact_hero from './Contact/contact_hero.jpg';
 
+import about_hero from './AboutUs/about_hero.jpg';
+
+import services_hero from './Services/services_hero.jpg';
+
+import operating_countries_hero from './OperatingCountries/operating_countries_hero.jpg';
+
+import study_abroad_hero from './StudyAbroad/study_abroad_hero.jpg';
+
+import australia_hero from './Australia/australia_hero.jpg';
+
+import visa_migration_hero from './VisaMigration/visa_migration_hero.jpg';
+
+import events_hero from './Events/events_hero.jpg';
+
+import meeting_hero from './Meeting/meeting_hero.jpg';
+
 import operating_countries from './Home/operating_countries.png';
 import operating_countries_background from './Home/operating_countries_background.jpg';
 import nepal_flag from './Home/nepal_flag.png';
@@ -52,6 +68,38 @@ const contactAssets = {
   contact_hero
 }
 
+const aboutAssets = {
+  about_hero
+}
+
+const servicesAssets = {
+  services_hero
+}
+
+const operatingCountriesAssets = {
+  operating_countries_hero
+}
+
+const studyAbroadAssets = {
+  study_abroad_hero
+}
+
+const australiaAssets = {
+  australia_hero
+}
+
+const visaMigrationAssets = {
+  visa_migration_hero
+}
+
+const eventsAssets = {
+  events_hero
+}
+
+const meetingAssets = {
+  meeting_hero
+}
+
 const logos = {
   amet_logo,
   acu_logo,
@@ -78,6 +126,14 @@ const certificates = [
 export {
   homeAssets,
   contactAssets,
+  aboutAssets,
+  servicesAssets,
+  operatingCountriesAssets,
+  studyAbroadAssets,
+  australiaAssets,
+  visaMigrationAssets,
+  eventsAssets,
+  meetingAssets,
   logos,
   certificates
 };

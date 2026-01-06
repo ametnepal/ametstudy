@@ -12,12 +12,12 @@ import Events from './pages/Events'
 import BookMeeting from './pages/BookMeeting'
 import Apply from './pages/Apply'
 import StudyAbroad from './pages/StudyAbroad/StudyAbroad'
-import Countries from './pages/StudyAbroad/Countries'
 import NotFound from './pages/NotFound'
 import TermsAndConditions from './pages/TermsAndConditions'
 import Policy from './pages/Policy'
 import SitemapPage from './pages/Sitemap'
 import Contact from './pages/Contact'
+import Australia from './pages/StudyAbroad/Australia'
 
 const Layout = () => {
   return(
@@ -50,7 +50,7 @@ function App() {
       </Route>
       <Route path='/study-abroad' element={<Layout />} >
         <Route path='' element={<StudyAbroad />} />
-        <Route path=':countryName' element={<Countries />} />
+        <Route path='australia' element={<Australia />} />
       </Route>
       <Route path='*' element={<NotFound />} />
     </Routes>
