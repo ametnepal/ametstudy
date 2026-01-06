@@ -69,8 +69,8 @@ const Services = () => {
             <section className="w-full py-10">
                 <div className="max-w-6xl mx-auto">
                     <PrimaryHeading text={ametServices.title} />
-                    <div className="mb-16 prose prose-lg">
-                        <p className="mx-5">
+                    <div className="mb-10 prose prose-lg">
+                        <p className="mx-5 mb-16">
                             {ametServices.missionStatement}
                         </p>
                         {/* <p className="mb-6">
@@ -124,30 +124,35 @@ const Services = () => {
                             <strong> Kathmandu</strong> and our global network through 
                             <strong> AMET Australia</strong>.
                         </p> */}
+                    
+
+                        <div className="px-4 sm:px-6 lg:px-8">
+                            <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
+                                {Object.entries(ametServices.services).map(([serviceKey, serviceData]) => (
+                                <div 
+                                    key={serviceKey} 
+                                    className="flex flex-col items-start gap-5 p-5 transition-all duration-300 bg-white border border-gray-100 rounded-sm group sm:flex-row sm:p-6 lg:p-7 hover:border-gray-200 hover:shadow-sm"
+                                >
+                                    <div className="flex items-center justify-center flex-shrink-0 w-12 h-12 transition-colors duration-300 rounded-md sm:w-14 sm:h-14 lg:w-16 lg:h-16 bg-primary-color/5 text-primary-color group-hover:bg-primary-color/10">
+                                        {serviceData.icon}
+                                    </div>
+                                    
+                                    <div className="flex-1">
+                                        <h3 className="mb-2 text-lg font-semibold text-gray-900 sm:mb-3 sm:text-xl">
+                                            {serviceData.key}
+                                        </h3>
+                                        <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
+                                            {serviceData.value}
+                                        </p>
+                                    </div>
+                                </div>
+                                ))}
+                            </div>
+                        </div>
                     </div>
 
-                    <div className="px-4 mb-16 sm:px-6 lg:px-8">
-                        <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
-                            {Object.entries(ametServices.services).map(([serviceKey, serviceData]) => (
-                            <div 
-                                key={serviceKey} 
-                                className="flex flex-col items-start gap-5 p-5 transition-all duration-300 bg-white border border-gray-100 group sm:flex-row sm:p-6 lg:p-7 rounded-xl hover:border-gray-200 hover:shadow-sm"
-                            >
-                                <div className="flex items-center justify-center flex-shrink-0 w-12 h-12 transition-colors duration-300 rounded-lg sm:w-14 sm:h-14 lg:w-16 lg:h-16 bg-primary-color/5 text-primary-color group-hover:bg-primary-color/10">
-                                    {serviceData.icon}
-                                </div>
-                                
-                                <div className="flex-1">
-                                    <h3 className="mb-2 text-lg font-semibold text-gray-900 sm:mb-3 sm:text-xl">
-                                        {serviceData.key}
-                                    </h3>
-                                    <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
-                                        {serviceData.value}
-                                    </p>
-                                </div>
-                            </div>
-                            ))}
-                        </div>
+                    <div className="sr-only" aria-hidden="true">
+                        
                     </div>
                 </div>
             </section>

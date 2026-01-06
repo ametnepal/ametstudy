@@ -13,6 +13,10 @@ import about_hero from './AboutUs/about_hero.jpg';
 import services_hero from './Services/services_hero.jpg';
 
 import operating_countries_hero from './OperatingCountries/operating_countries_hero.jpg';
+import nepal_thumbnail from './OperatingCountries/nepal_thumbnail.jpg';
+import india_thumbnail from './OperatingCountries/india_thumbnail.jpg';
+import bangladesh_thumbnail from './OperatingCountries/bangladesh_thumbnail.jpg';
+import srilanka_thumbnail from './OperatingCountries/srilanka_thumbnail.jpg';
 
 import study_abroad_hero from './StudyAbroad/study_abroad_hero.jpg';
 
@@ -77,7 +81,11 @@ const servicesAssets = {
 }
 
 const operatingCountriesAssets = {
-  operating_countries_hero
+  operating_countries_hero,
+  nepal_thumbnail,
+  india_thumbnail,
+  bangladesh_thumbnail,
+  srilanka_thumbnail
 }
 
 const studyAbroadAssets = {
