@@ -4,7 +4,6 @@ import Footer from './components/Footer'
 import NavBar from './components/Navbar'
 import ScrollToTop from './components/ScrollToTop'
 import Home from './pages/Home'
-import { Contact } from 'lucide-react'
 import About from './pages/About'
 import Services from './pages/Services'
 import OperatingCountries from './pages/OperatingCountries'
@@ -18,6 +17,7 @@ import NotFound from './pages/NotFound'
 import TermsAndConditions from './pages/TermsAndConditions'
 import Policy from './pages/Policy'
 import SitemapPage from './pages/Sitemap'
+import Contact from './pages/Contact'
 
 const Layout = () => {
   return(

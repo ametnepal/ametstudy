@@ -124,7 +124,7 @@ const Footer = () => {
                                 <p className="text-sm text-gray-300">
                                     New Baneshwor Chowk,<br />
                                     (Level 4, Global IME Building)<br />
-                                    Kathmandu,<br />
+                                    Kathmandu (44600),<br />
                                     Nepal
                                 </p>
                             </div>
