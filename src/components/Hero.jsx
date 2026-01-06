@@ -24,14 +24,14 @@ const Hero = ({ heading, subheading, backgroundImage, children }) => {
     ].filter(Boolean);
     
     return (
-        <div 
+        <section 
             className="relative flex items-center justify-center h-screen bg-blue-100"
             style={{ backgroundImage: `url(${backgroundImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
         >
             <div className="absolute inset-0 min-h-screen bg-primary-color" style={{opacity: backgroundImage ? "0.8" : "1"}}></div>
             <div className="z-10 flex flex-col items-center max-w-4xl gap-5 text-center text-white">
                 <h1 className="text-3xl font-semibold leading-relaxed md:text-5xl lg:text-5xl">{heading}</h1>
-                {subheading && <h3 className="text-2xl font-semibold">{subheading}</h3>}
+                {subheading && <h3 className="mx-5 text-2xl font-semibold md:mx-0">{subheading}</h3>}
                 {children}
                 <nav className="flex items-center gap-2 text-xs cursor-default md:text-sm">
                     {breadcrumbs.map((crumb, index) => (
@@ -54,7 +54,7 @@ const Hero = ({ heading, subheading, backgroundImage, children }) => {
                     ))}
                 </nav>
             </div>
-        </div>
+        </section>
     )
 }
 

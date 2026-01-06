@@ -18,6 +18,7 @@ import Policy from './pages/Policy'
 import SitemapPage from './pages/Sitemap'
 import Contact from './pages/Contact'
 import Australia from './pages/StudyAbroad/Australia'
+import NewZealand from './pages/StudyAbroad/NewZealand'
 
 const Layout = () => {
   return(
@@ -51,6 +52,7 @@ function App() {
       <Route path='/study-abroad' element={<Layout />} >
         <Route path='' element={<StudyAbroad />} />
         <Route path='australia' element={<Australia />} />
+        <Route path='new-zealand' element={<NewZealand />} />
       </Route>
       <Route path='*' element={<NotFound />} />
     </Routes>
@@ -62,6 +64,7 @@ export const allRoutes = [
   '/about',
   '/study-abroad',
   '/study-abroad/australia',
+  '/study-abroad/new-zealand',
   '/services',
   '/operating-countries',
   '/visa-migration',

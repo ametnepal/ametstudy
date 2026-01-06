@@ -41,7 +41,7 @@ const About = () => {
                 answer: "Our support continues with pre-departure briefings, accommodation assistance, airport pickup coordination, and ongoing guidance throughout your studies. We're committed to your success from application to graduation and beyond."
             }
         ]
-        };
+    };
 
     return (
         <div>
@@ -52,8 +52,7 @@ const About = () => {
                     
                     <PrimaryHeading text={storySection.title} className="mb-10" />
                     
-                    
-                    <div className="mx-auto mb-10 prose prose-lg">
+                    <div className="mb-10 prose prose-lg">
                         <p className="mb-6">
                             <strong>AMET Study</strong> operates as the 
                             <strong> South Asia Regional Office</strong> headquartered in 
