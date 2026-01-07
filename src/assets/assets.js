@@ -19,8 +19,13 @@ import bangladesh_thumbnail from './OperatingCountries/bangladesh_thumbnail.jpg'
 import srilanka_thumbnail from './OperatingCountries/srilanka_thumbnail.jpg';
 
 import study_abroad_hero from './StudyAbroad/study_abroad_hero.jpg';
+import australia_flag from './StudyAbroad/australia_flag.png';
+import newzealand_flag from './StudyAbroad/newzealand_flag.png';
+import australia_cover from './StudyAbroad/australia_cover.jpg';
 
 import australia_hero from './Australia/australia_hero.jpg';
+
+import newzealand_hero from './NewZealand/newzealand_hero.jpg';
 
 import visa_migration_hero from './VisaMigration/visa_migration_hero.jpg';
 
@@ -89,11 +94,18 @@ const operatingCountriesAssets = {
 }
 
 const studyAbroadAssets = {
-  study_abroad_hero
+  study_abroad_hero,
+  australia_flag,
+  newzealand_flag,
+  australia_cover
 }
 
 const australiaAssets = {
   australia_hero
+}
+
+const newzealandAssets = {
+  newzealand_hero
 }
 
 const visaMigrationAssets = {
@@ -139,6 +151,7 @@ export {
   operatingCountriesAssets,
   studyAbroadAssets,
   australiaAssets,
+  newzealandAssets,
   visaMigrationAssets,
   eventsAssets,
   meetingAssets,

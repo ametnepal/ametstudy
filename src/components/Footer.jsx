@@ -13,6 +13,7 @@ const Footer = () => {
         { name: 'About Us', path: '/about' },
         { name: 'Study Abroad', path: '/study-abroad' },
         { name: 'Services', path: '/services' },
+        { name: 'Operating Countries', path: '/operating-countries' },
         { name: 'Visa/Migration', path: '/visa-migration' },
         { name: 'Events', path: '/events' },
         { name: 'Contact Us', path: '/contact' }
