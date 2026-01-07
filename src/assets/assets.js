@@ -28,6 +28,12 @@ import australia_hero from './Australia/australia_hero.jpg';
 import newzealand_hero from './NewZealand/newzealand_hero.jpg';
 
 import visa_migration_hero from './VisaMigration/visa_migration_hero.jpg';
+import employer_sponsored_visa from './VisaMigration/employer_sponsored_visa.jpg';
+import family_partner_visa from './VisaMigration/family_partner_visa.jpg';
+import general_skilled_migration from './VisaMigration/general_skilled_migration.jpg';
+import skill_shortage_visa from './VisaMigration/skill_shortage_visa.jpg';
+import student_visa from './VisaMigration/student_visa.jpg';
+import visitor_holiday_visa from './VisaMigration/visitor_holiday_visa.jpg';
 
 import events_hero from './Events/events_hero.jpg';
 
@@ -109,7 +115,13 @@ const newzealandAssets = {
 }
 
 const visaMigrationAssets = {
-  visa_migration_hero
+  visa_migration_hero,
+  employer_sponsored_visa,
+  family_partner_visa,
+  general_skilled_migration,
+  skill_shortage_visa,
+  student_visa,
+  visitor_holiday_visa
 }
 
 const eventsAssets = {

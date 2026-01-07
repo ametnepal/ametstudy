@@ -1,10 +1,236 @@
-import { visaMigrationAssets } from "../assets/assets";
+import { Link } from "react-router-dom";
+import { homeAssets, logos, visaMigrationAssets } from "../assets/assets";
 import Hero from "../components/Hero";
+import PrimaryHeading from "../components/PrimaryHeading";
+import ServiceCard from "../components/ServiceCard";
+import { Swiper, SwiperSlide } from "swiper/react";
+import 'swiper/css';
+import 'swiper/css/pagination';
+import 'swiper/css/autoplay';
+import { Autoplay } from "swiper/modules";
+import ContactSection from "../components/Sections/ContactSection";
 
 const VisaMigration = () => {
+    const heroContent = {
+        headline: "We offer clear, honest and personalized advice on visa/migration matters."
+    }
+
+    const migrateToAustraliaData = {
+        title: "Why Migrate to Australia?",
+        description: "Australia remains one of the world's strongest economies, attracting people globally for its diversity, amazing landscapes, and outstanding quality of life. The Australian Migration Program is open to anyone who meets the criteria set out in law, regardless of ethnic origin, gender, or religion. If you are a non-resident seeking the opportunity to live, study, and work in Australia, a range of visa pathways are available. Our service is designed to efficiently navigate you through Australia's complex immigration rules and regulations to help you achieve your migration goals.",
+        migrationAgents: [
+            {
+                name: "Brenton Roberts",
+                title: "Quality Assurance & Compliance Manager",
+                maraNumber: "MARA Number: 1803272",
+                bio: "Brenton graduated with a Bachelor of Science majoring in Psychology from University of Melbourne in 2007. He began working for AMET early in 2016 gaining experience in all areas of the international student application process. Making regular visits to AMET’s partner institutions and communicating with all members of the AMET team have provided insight into the international student experience in Australia. In 2017 Brenton studied a Graduate Certificate in Australian Migration Law and Practice at the Australian National University and was registered with the Office of the Migration Agents Registration Authority (MARA) in April 2018. Now Brenton spends a lot of his time contemplating the Education Services for Overseas Students (ESOS) Act and Genuine Temporary Entrant (GTE) statements.",
+                expertise: "Now, Brenton dedicates significant time to the intricacies of the Education Services for Overseas Students (ESOS) Act and Genuine Temporary Entrant (GTE) requirements."
+            }
+        ]
+    };
+
+    const visaServices = [
+        {
+            title: "Temporary Skill Shortage Visa",
+            description: "The TSS visa allows Australian employers to sponsor skilled workers for temporary employment in positions they cannot fill locally. We assist with employer sponsorship, nomination applications, and visa lodgement for primary applicants and their family members.",
+            image: visaMigrationAssets.skill_shortage_visa,
+        },
+        {
+            title: "Visitor and Working Holiday Visas",
+            description: "Temporary visas for tourism, visiting family, or working while holidaying in Australia. We guide you through the appropriate visa type based on your nationality, age, and purpose of visit.",
+            image: visaMigrationAssets.visitor_holiday_visa,
+        },
+        {
+            title: "Family and Partner Visas",
+            description: "Pathways for partners, parents, children and other family members of Australian citizens, permanent residents, or eligible New Zealand citizens to live in Australia permanently or temporarily.",
+            image: visaMigrationAssets.family_partner_visa,
+        },
+        {
+            title: "Employer Sponsored Visa",
+            description: "Permanent residency visa for skilled workers nominated by an approved Australian employer. We assist with the three streams: Temporary Residence Transition, Direct Entry, and Agreement stream.",
+            image: visaMigrationAssets.employer_sponsored_visa,
+        },
+        {
+            title: "General Skilled Migration",
+            description: "Points-tested visas for skilled workers not sponsored by an employer. These include independent, state-sponsored, and regional visas leading to permanent residency.",
+            image: visaMigrationAssets.general_skilled_migration,
+        },
+        {
+            title: "Student and Graduate Temporary Visa",
+            description: "Study in Australia with a Student visa (subclass 500) and transition to post-study work opportunities with the Temporary Graduate visa (subclass 485). We assist with course selection, GTE statements, and post-study pathways.",
+            image: visaMigrationAssets.student_visa,
+        }
+    ]
+
+    const universities = [
+        {
+            name: 'Bond University',
+            logo: logos.bond_logo,
+            url: 'https://www.bond.edu.au/'
+        },
+        {
+            name: 'AEAS Australia',
+            logo: logos.aeas_logo,
+            url: 'https://www.aeas.com.au/'
+        },
+        {
+            name: 'University of Queensland',
+            logo: logos.university_of_queensland_logo,
+            url: 'https://www.uq.edu.au/'
+        },
+        {
+            name: 'RMIT University',
+            logo: logos.RMIT_logo,
+            url: 'https://www.rmit.edu.au/'
+        },
+        {
+            name: 'Queensland University of Technology',
+            logo: logos.qut_logo,
+            url: 'https://www.qut.edu.au/'
+        },
+        {
+            name: 'Griffith University',
+            logo: logos.griffith_logo,
+            url: 'https://www.griffith.edu.au/'
+        },
+        {
+            name: 'Southern Cross University',
+            logo: logos.southern_cross_logo,
+            url: 'https://www.scu.edu.au/'
+        },
+        {
+            name: 'Australian Catholic University',
+            logo: logos.acu_logo,
+            url: 'https://www.acu.edu.au/'
+        }
+    ]
+    
     return (
         <div>
-            <Hero heading={"Visa / Migration"} backgroundImage={visaMigrationAssets.visa_migration_hero} />
+            <Hero heading={heroContent.headline} backgroundImage={visaMigrationAssets.visa_migration_hero}>
+                <button className="mt-5">
+                    <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium bg-yellow-500 rounded-sm hover:opacity-80 text-secondary-color">
+                        Book A Free Consultation
+                    </Link>
+                </button>
+            </Hero>
+
+            <section className="w-full py-10">
+                <div className="max-w-6xl mx-auto">
+                    <PrimaryHeading text={migrateToAustraliaData.title} />
+                    <p className="mx-5 md:mx-0">{migrateToAustraliaData.description}</p>
+                    <div className="mx-5 md:mx-auto">
+                        <h2 className="mt-10 text-3xl font-bold">We efficiently navigate you through the complex Australian immigration rules and regulations and help you to achieve your immigration goals.</h2>
+                        <Link 
+                            to={"/book-meeting"} 
+                            className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
+                        >
+                            Book An Online Appointment
+                        </Link>
+                    </div>
+                </div>
+            </section>
+
+            <section className="w-full pb-10 bg-dark-section">
+                <div className="p-8 px-5 mx-auto max-w-7xl md:py-10">
+                    <PrimaryHeading text="What Do You Need Help With?" className="mb-10 md:mb-14" />
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-1 lg:grid-cols-3 md:gap-6">
+                        {visaServices.map((service, index) => (
+                            <ServiceCard key={index} service={service} index={index} />
+                        ))}
+                    </div>
+                </div>
+            </section>
+            
+            <section className="w-full py-10">
+                <div className="max-w-6xl mx-auto">
+                    <PrimaryHeading text={"AMET Migration Agents and Visa Assitant"} />
+                    <p className="mx-5 mb-3 font-medium md:mx-0">{migrateToAustraliaData.migrationAgents[0].name}</p>
+                    <p className="mx-5 font-semibold md:mx-0">{migrateToAustraliaData.migrationAgents[0].title}</p>
+                    <p className="mx-5 mb-5 font-semibold md:mx-0">{migrateToAustraliaData.migrationAgents[0].maraNumber}</p>
+                    <p className="mx-5 md:mx-0">{migrateToAustraliaData.migrationAgents[0].bio}</p>
+                    {/* <div className="px-4 mx-auto sm:px-6">
+                        <h2 className="mt-10 text-3xl font-bold">We efficiently navigate you through the complex Australian immigration rules and regulations and help you to achieve your immigration goals.</h2>
+                        <Link 
+                            to={"/book-meeting"} 
+                            className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
+                        >
+                            Book An Online Appointment
+                        </Link>
+                    </div> */}
+                </div>
+            </section>
+
+            <section className="w-full py-10 md:py-14 lg:py-16">
+                <div className="container px-5">
+                    <PrimaryHeading text="Our Key University Partners" className="mb-6 text-center md:mb-10" />
+                    <div>
+                        <Swiper
+                            modules={[Autoplay]}
+                            spaceBetween={24}
+                            slidesPerView={1}
+                            centeredSlides={false}
+                            loop={true}
+                            autoplay={{
+                                delay: 3000,
+                                disableOnInteraction: false,
+                                pauseOnMouseEnter: false,
+                            }}
+                            breakpoints={{
+                                640: {
+                                    slidesPerView: 2,
+                                    centeredSlides: false,
+                                    spaceBetween: 16,
+                                },
+                                768: {
+                                    slidesPerView: 3,
+                                    centeredSlides: false,
+                                    spaceBetween: 20,
+                                },
+                                1024: {
+                                    slidesPerView: 4,
+                                    centeredSlides: false,
+                                    spaceBetween: 24,
+                                },
+                                1280: {
+                                    slidesPerView: 5,
+                                    centeredSlides: true,
+                                    spaceBetween: 24,
+                                },
+                            }}
+                            speed={500}
+                            grabCursor={true}
+                            className="mySwiper"
+                        >
+                            {
+                                universities.map((university, index) => (
+                                    <SwiperSlide key={index} className="flex items-center justify-center p-4 transition-colors duration-300 bg-white border border-gray-200 hover:border-primary-color">
+                                        <a
+                                            href={university.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex flex-col items-center justify-center w-full h-full p-4 space-y-3"
+                                        >
+                                            <div className="flex items-center justify-center w-32 h-16">
+                                                <img
+                                                    src={university.logo}
+                                                    alt={university.name}
+                                                    className="object-contain max-w-full max-h-full"
+                                                />
+                                            </div>
+                                            <span className="text-sm font-medium text-center text-gray-600">
+                                                {university.name}
+                                            </span>
+                                        </a>
+                                    </SwiperSlide>
+                                ))
+                            }
+                        </Swiper>
+                    </div>
+                </div>
+            </section>
+
+            <ContactSection />
         </div>
     )
 }

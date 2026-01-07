@@ -22,17 +22,17 @@ const Footer = () => {
     const studyDestinations = [
         { name: 'Australia', path: '/study-abroad/australia' },
         { name: 'New Zealand', path: '/study-abroad/new-zealand' },
-        { name: 'United Kingdom', path: '/study-abroad/uk' },
-        { name: 'Canada', path: '/study-abroad/canada' }
+        { name: 'United Kingdom', path: '/study-abroad/australia' },
+        { name: 'Canada', path: '/study-abroad/australia' }
     ];
 
     const services = [
-        { name: 'University Admissions', path: '/services/admissions' },
-        { name: 'Visa Processing', path: '/services/visa-processing' },
-        { name: 'Career Counseling', path: '/services/counseling' },
-        { name: 'IELTS Preparation', path: '/services/ielts' },
-        { name: 'Documentation', path: '/services/documentation' },
-        { name: 'Pre-departure Briefing', path: '/services/pre-departure' }
+        { name: 'Overseas Student Health Cover', path: '/services' },
+        { name: 'Guaranteed Airport Pickup', path: '/services' },
+        { name: 'Secure International Fund Transfer', path: '/services' },
+        { name: 'IELTS. PTE, TOFEL Preparation', path: '/services' },
+        { name: 'Verified Accomodation Placement', path: '/services' },
+        { name: 'Career Placement Abroad', path: '/services' }
     ];
 
     const socialLinks = [

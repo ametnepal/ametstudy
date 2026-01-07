@@ -71,8 +71,8 @@ const NavBar = () => {
             items: [
                 { name: 'Australia', link: '/study-abroad/australia' },
                 { name: 'New Zealand', link: '/study-abroad/new-zealand' },
-                { name: 'UK', link: '/study-abroad/uk' },
-                { name: 'Canada', link: '/study-abroad/canada' },
+                { name: 'UK', link: '/study-abroad/australia' },
+                { name: 'Canada', link: '/study-abroad/australia' },
             ]
         },
         { 
