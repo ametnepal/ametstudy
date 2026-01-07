@@ -71,8 +71,8 @@ const Australia = () => {
 
             <section className="w-full py-10">
                 <div className="max-w-6xl mx-auto">
-                    <PrimaryHeading text={"Why Study In Australia?"} />
-                    <p>{studyInAustraliaData.description}</p>
+                    <PrimaryHeading text={studyInAustraliaData.title} />
+                    <p className="mx-5">{studyInAustraliaData.description}</p>
 
                     <div className="py-8 lg:py-12">
                         <div className="px-4 mx-auto sm:px-6">
