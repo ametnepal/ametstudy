@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-import { australiaAssets, newzealandAssets, studyAbroadAssets } from "../../assets/assets";
+import { newzealandAssets, studyAbroadAssets } from "../../assets/assets";
 import Hero from "../../components/Hero";
 import PrimaryHeading from "../../components/PrimaryHeading";
+import { ArrowRight } from "lucide-react";
 
 const StudyAbroad = () => {
 
@@ -71,7 +72,6 @@ const StudyAbroad = () => {
                                         key={country.id}
                                         className="overflow-hidden bg-white border border-gray-300 rounded-sm group"
                                     >
-                                        {/* Image */}
                                         <div className="aspect-[4/3] overflow-hidden">
                                             <img 
                                                 src={country.image} 
@@ -80,7 +80,6 @@ const StudyAbroad = () => {
                                             />
                                         </div>
                                         
-                                        {/* Content */}
                                         <div className="p-6">
                                             <div className="flex items-start justify-between pl-2 mb-4 border-l-4 border-primary-color">
                                                 <h3 className="text-xl font-semibold text-gray-900">
@@ -115,9 +114,9 @@ const StudyAbroad = () => {
 
                                             <Link 
                                                 to={country.link} 
-                                                className="relative flex items-center justify-center w-full min-w-full px-4 py-2 mt-10 font-medium text-white transition duration-300 rounded-sm bg-primary-color text-md"
+                                                className="relative flex items-center justify-center w-full min-w-full gap-2 px-4 py-2 mt-10 font-medium text-white transition duration-300 rounded-sm bg-primary-color text-md"
                                             >
-                                                Learn More
+                                                Learn More <ArrowRight size={18} />
                                             </Link>
                                         </div>
                                     </div>
