@@ -9,9 +9,9 @@ const BookMeeting = () => {
             
             <section className="py-12 md:py-16">
                 <div className="container max-w-6xl px-4 mx-auto">
-                    <div className="flex flex-col gap-10 lg:flex-row lg:gap-16">
+                    <div className="flex flex-col gap-10 lg:flex-col lg:gap-16">
                         
-                        <div className="lg:w-1/2">
+                        <div className="">
                             {/* <h2 className="mb-6 text-3xl font-bold text-gray-800 md:text-4xl">
                                 Schedule Your Free Consultation
                             </h2> */}
@@ -82,14 +82,16 @@ const BookMeeting = () => {
                             </div>
                         </div>
                         
-                        <div className="lg:w-1/2">
+                        <div className="">
                             <div className="h-full p-6 bg-white border border-gray-200 rounded-sm shadow-lg md:p-8">
                                 <h3 className="mb-2 text-2xl font-bold text-gray-800">Select a Date & Time</h3>
                                 <p className="mb-6 text-gray-500">Please choose your preferred time zone.</p>
                                 
                                 <div className="text-center bg-gray-100 border-2 border-gray-300 border-dashed rounded-sm">
-                                    <div className="calendly-inline-widget min-w-full h-[700px]" data-url="https://calendly.com/ametnepal/30min?primary_color=bc232b"></div>
+                                    {/* <!-- Calendly inline widget begin --> */}
+                                    <div className="h-[700px] min-w-full calendly-inline-widget" data-url="https://calendly.com/ametnepal?primary_color=bc232b"></div>
                                     <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+                                    {/* <!-- Calendly inline widget end --> */}
                                 </div>
                                 
                                 <div className="pt-8 mt-8 border-t border-gray-200">
