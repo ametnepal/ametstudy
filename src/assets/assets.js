@@ -39,6 +39,8 @@ import events_hero from './Events/events_hero.jpg';
 
 import meeting_hero from './Meeting/meeting_hero.jpg';
 
+import apply_hero from './ApplyNow/apply_now_hero.jpg';
+
 import operating_countries from './Home/operating_countries.png';
 import operating_countries_background from './Home/operating_countries_background.jpg';
 import nepal_flag from './Home/nepal_flag.png';
@@ -132,6 +134,10 @@ const meetingAssets = {
   meeting_hero
 }
 
+const applyNowAssets = {
+  apply_hero
+}
+
 const logos = {
   amet_logo,
   acu_logo,
@@ -167,6 +173,7 @@ export {
   visaMigrationAssets,
   eventsAssets,
   meetingAssets,
+  applyNowAssets,
   logos,
   certificates
 };
