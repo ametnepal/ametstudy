@@ -88,7 +88,7 @@ const BookMeeting = () => {
                                 <p className="mb-6 text-gray-500">Please choose your preferred time zone.</p>
                                 
                                 <div className="text-center bg-gray-100 border-2 border-gray-300 border-dashed rounded-sm">
-                                    <div className="calendly-inline-widget min-w-full h-[700px]" data-url="https://calendly.com/ametnepal/30min"></div>
+                                    <div className="calendly-inline-widget min-w-full h-[700px]" data-url="https://calendly.com/ametnepal/30min?primary_color=bc232b"></div>
                                     <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
                                 </div>
                                 
