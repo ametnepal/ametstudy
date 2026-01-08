@@ -109,7 +109,7 @@ const VisaMigration = () => {
         <div>
             <Hero heading={heroContent.headline} backgroundImage={visaMigrationAssets.visa_migration_hero}>
                 <button className="mt-5">
-                    <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium bg-yellow-500 rounded-sm hover:opacity-80 text-secondary-color">
+                    <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
                         Book A Free Consultation
                     </Link>
                 </button>

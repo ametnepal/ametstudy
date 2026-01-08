@@ -133,7 +133,7 @@ const Home = () => {
                         Start Your Journey with AMET Today!
                     </h3>
                     <button className="mt-5">
-                        <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium bg-yellow-500 rounded-sm hover:opacity-80 text-secondary-color">
+                        <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
                             Book A Free Consultation
                         </Link>
                     </button>
@@ -239,8 +239,10 @@ const Home = () => {
                         <p className="max-w-2xl mx-auto mb-6 text-gray-600">
                             Take the first step towards your study abroad dreams. Book a free consultation with our experts today.
                         </p>
-                        <button className="px-8 py-3 font-medium transition-colors duration-300 rounded-sm text-secondary-color bg-accent-color">
-                            Book a Free Consultation
+                        <button className="mt-5">
+                            <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
+                                Book A Free Consultation
+                            </Link>
                         </button>
                     </div>
                 </div>
@@ -290,8 +292,8 @@ const Home = () => {
                                     <img src={homeAssets.srilanka_flag} alt="Sri Lanka" className="h-3 mr-2 sm:h-4" />Sri Lanka
                                 </li>
                             </ul>
-                            <button className="px-6 py-3 mt-10 transition duration-300 rounded-sm text-secondary-color bg-accent-color">
-                                <Link to="/book-meeting" className="text-lg font-medium">
+                            <button className="mt-5">
+                                <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
                                     Book A Free Consultation
                                 </Link>
                             </button>

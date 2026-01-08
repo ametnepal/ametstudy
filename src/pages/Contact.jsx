@@ -10,7 +10,7 @@ const Contact = () => {
         <div>
             <Hero heading={"Let’s Talk — Book Your Free Consultation"} subheading={"Not sure where to start? Book a free consultation with our team and let us help you plan your abroad journey."} backgroundImage={contactAssets.contact_hero}>
                 <button className="mt-5">
-                    <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium bg-yellow-500 rounded-sm hover:opacity-80 text-secondary-color">
+                    <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
                         Book A Free Consultation
                     </Link>
                 </button>
