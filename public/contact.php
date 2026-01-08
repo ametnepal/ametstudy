@@ -1,26 +1,35 @@
 <?php
+    header("Access-Control-Allow-Origin: https://www.ametstudy.com");
+    header("Access-Control-Allow-Methods: POST, OPTIONS");
+    header("Access-Control-Allow-Headers: Content-Type");
+    header("Content-Type: application/json");
 
-header("Access-Control-Allow-Origin: *"); // allow requests from your React app
-header("Content-Type: application/json");
+    if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
+        http_response_code(200);
+        exit;
+    }
 
-if($_SERVER["REQUEST_METHOD"] == "POST"){
     $data = json_decode(file_get_contents("php://input"), true);
 
-    $name = $data['name'];
-    $email = $data['email'];
-    $phone = $data['phone'];
-    $nationality = $data['nationality'];
-    $message = $data['message'];
+    if (!$data) {
+        echo json_encode(["success" => false, "message" => "Invalid data"]);
+        exit;
+    }
+
+    $name = htmlspecialchars($data['name']);
+    $email = htmlspecialchars($data['email']);
+    $phone = htmlspecialchars($data['phone']);
+    $nationality = htmlspecialchars($data['nationality']);
+    $message = htmlspecialchars($data['message']);
 
     $to = "ametnepal@gmail.com";
-    $subject = "Message From $name";
-    $body = "Name: $name\nEmail: $email\Phone: $phone\nNationality: $nationality\nMessage:\n$message";
+    $subject = "New Contact Message";
+    $body = "Name: $name\nEmail: $email\Phone: $phone\nationality: $nationality\nMessage:\n$message";
     $headers = "From: contact@ametstudy.com\r\n";
 
-    if(mail($to, $subject, $body, $headers)){
-        echo "Message sent successfully!";
+    if (mail($to, $subject, $body, $headers)) {
+        echo json_encode(["success" => true]);
     } else {
-        echo "Failed to send message.";
+        echo json_encode(["success" => false, "message" => "Mail failed"]);
     }
-}
-?>
+>
