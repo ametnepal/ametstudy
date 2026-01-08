@@ -37,7 +37,7 @@ const Footer = () => {
 
     const socialLinks = [
         { icon: <FontAwesomeIcon icon={faFacebookF} />, url: 'https://www.facebook.com/profile.php?id=61585645441294', label: 'Facebook' },
-        { icon: <FontAwesomeIcon icon={faXTwitter} />, url: 'https://twitter.com/ametstudy', label: 'Twitter' },
+        { icon: <FontAwesomeIcon icon={faXTwitter} />, url: 'https://x.com/ametnepal', label: 'X' },
         { icon: <FontAwesomeIcon icon={faInstagram} />, url: 'https://www.instagram.com/ametnepal/', label: 'Instagram' },
         { icon: <FontAwesomeIcon icon={faLinkedin} />, url: 'https://www.linkedin.com/in/amet-education-and-migration-nepal/', label: 'LinkedIn' }
     ];
