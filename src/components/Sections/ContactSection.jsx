@@ -1,8 +1,29 @@
-import { memo } from "react"
+import { memo, useState } from "react"
 import PrimaryHeading from "../PrimaryHeading"
 import { Mail, MapPin, Phone } from "lucide-react"
 
 const ContactSection = ({ background }) => {
+    const [form, setForm] = useState({ name: "", email: "", phone: "", nationality: "", message: "" });
+    const [isDisabled, setIsDisabled] = useState(false);
+
+    const handleChange = (e) => {
+        setForm({ ...form, [e.target.name]: e.target.value });
+    };
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        setIsDisabled(true);
+
+        const res = await fetch("https://ametstudy.com/contact.php", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(form),
+        });
+
+        const data = await res.json();
+        setIsDisabled(false);
+    };
+
     return (
         <section className={`w-full py-10 ${background == "dark" && "bg-dark-section"} md:py-14`}>
             <div className="container max-w-6xl px-4 mx-auto">
@@ -33,11 +54,13 @@ const ContactSection = ({ background }) => {
                                 Send us a Message
                             </h2>
                             
-                            <form className="space-y-6">
+                            <form className="space-y-6" onSubmit={handleSubmit}>
                                 <div>
                                     <input
                                         type="text"
                                         placeholder="Your Name"
+                                        name="name"
+                                        onChange={handleChange}
                                         className="w-full px-4 py-3 bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-color"
                                         required
                                     />
@@ -47,6 +70,8 @@ const ContactSection = ({ background }) => {
                                     <input
                                         type="email"
                                         placeholder="Email Address"
+                                        name="email"
+                                        onChange={handleChange}
                                         className="w-full px-4 py-3 bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-color"
                                         required
                                     />
@@ -67,6 +92,8 @@ const ContactSection = ({ background }) => {
                                     <input
                                         type="tel"
                                         placeholder="Phone Number"
+                                        name="phone"
+                                        onChange={handleChange}
                                         className="w-full py-3 pl-24 pr-4 transition-all bg-white border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-color focus:border-transparent"
                                         required
                                         pattern="[0-9]{10}"
@@ -78,7 +105,9 @@ const ContactSection = ({ background }) => {
                                     <select
                                         className="w-full px-4 py-3 transition-all bg-white border border-gray-300 rounded-lg appearance-none focus:outline-none focus:ring-2 focus:ring-primary-color focus:border-transparent"
                                         required
+                                        onChange={handleChange}
                                         defaultValue=""
+                                        name="nationality"
                                     >
                                         <option value="" disabled hidden>Select Nationality</option>
                                         <option value="Nepal">Nepal</option>
@@ -98,14 +127,17 @@ const ContactSection = ({ background }) => {
                                     <textarea
                                         rows={4}
                                         placeholder="Your Message"
+                                        onChange={handleChange}
                                         className="w-full px-4 py-3 bg-white border border-gray-300 resize-none focus:outline-none focus:ring-2 focus:ring-primary-color"
                                         required
+                                        name="message"
                                     ></textarea>
                                 </div>
                                 
                                 <button
                                     type="submit"
                                     className="w-full py-3.5 bg-primary-color text-white font-bold rounded-sm hover:bg-red-700 transition-colors duration-300"
+                                    disabled={isDisabled}
                                 >
                                     Send Message
                                 </button>
