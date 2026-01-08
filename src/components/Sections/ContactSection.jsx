@@ -1,6 +1,7 @@
 import { memo, useState } from "react"
 import PrimaryHeading from "../PrimaryHeading"
 import { Mail, MapPin, Phone } from "lucide-react"
+import { TailSpin } from "react-loader-spinner";
 
 const ContactSection = ({ background }) => {
     const [form, setForm] = useState({ name: "", email: "", phone: "", nationality: "", message: "" });
@@ -14,13 +15,19 @@ const ContactSection = ({ background }) => {
         e.preventDefault();
         setIsDisabled(true);
 
-        const res = await fetch("https://ametstudy.com/contact.php", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(form),
-        });
-
-        const data = await res.json();
+        try {
+            const res = await fetch("https://ametstudy.com/contact.php", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(form),
+            });
+            
+            alert("Message Sent Successfully!")
+        }
+        catch (err) {
+            alert("There was a problem! Please try again later.")
+        }
+        
         setIsDisabled(false);
     };
 
@@ -136,10 +143,23 @@ const ContactSection = ({ background }) => {
                                 
                                 <button
                                     type="submit"
-                                    className="w-full py-3.5 bg-primary-color text-white font-bold rounded-sm hover:bg-red-700 transition-colors duration-300"
+                                    className="w-full py-3.5 bg-primary-color text-white font-bold rounded-sm hover:bg-red-700 transition-colors duration-300 disabled:bg-primary-color/50 disabled:cursor-not-allowed"
                                     disabled={isDisabled}
                                 >
-                                    Send Message
+                                    {
+                                        isDisabled ? <TailSpin
+                                                        visible={true}
+                                                        height="30"
+                                                        width="30"
+                                                        color="#fff"
+                                                        ariaLabel="tail-spin-loading"
+                                                        radius="1"
+                                                        wrapperStyle={{}}
+                                                        wrapperClass="flex items-center justify-center"
+                                                    />
+
+                                                    : "Send Message"
+                                    }
                                 </button>
                             </form>
                             
