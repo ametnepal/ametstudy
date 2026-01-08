@@ -14,7 +14,7 @@ const ContactSection = ({ background }) => {
         e.preventDefault();
         setIsDisabled(true);
 
-        const res = await fetch("https://ametstudy.com/contact.php", {
+        const res = await fetch("https://www.ametstudy.com/contact.php", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(form),
