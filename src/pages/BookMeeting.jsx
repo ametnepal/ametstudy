@@ -95,7 +95,7 @@ const BookMeeting = () => {
                                 <div className="pt-8 mt-8 border-t border-gray-200">
                                     <h4 className="mb-2 font-bold text-gray-700">Prefer to schedule another way?</h4>
                                     <p className="text-gray-600">
-                                        Email us at <a href="mailto:consult@amet.com.au" className="text-primary-color hover:underline">nepal@amet.com.au</a> or call <span className="font-semibold text-primary-color">+977-9855053942 | +977-1-4580660</span>.
+                                        Email us at <a href="mailto:nepal@amet.com.au" className="text-primary-color hover:underline">nepal@amet.com.au</a> or call <span className="font-semibold text-primary-color">+977-9855053942 | +977-1-4580660</span>.
                                     </p>
                                 </div>
                             </div>

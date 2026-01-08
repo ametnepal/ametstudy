@@ -125,7 +125,7 @@ const ContactSection = ({ background }) => {
                                         <Phone size={18} className="text-primary-color" />
                                         +977-9855053942 | +977-1-4580660
                                     </a>
-                                    <a href="mailto:info@ametstudy.com" className="flex items-center gap-2 text-gray-700 hover:text-primary-color">
+                                    <a href="mailto:nepal@ametstudy.com.au" className="flex items-center gap-2 text-gray-700 hover:text-primary-color">
                                         <Mail size={18} className="text-primary-color" />
                                         nepal@amet.com.au
                                     </a>

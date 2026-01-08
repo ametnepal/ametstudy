@@ -141,7 +141,7 @@ const Footer = () => {
                             <div className="flex items-center space-x-3">
                                 <Mail className="text-primary-color" size={18} />
                                 <a 
-                                    href="mailto:info@ametstudy.com" 
+                                    href="mailto:nepal@ametstudy.com.au" 
                                     className="text-sm text-gray-300 transition-colors duration-200 hover:text-primary-color"
                                 >
                                     nepal@amet.com.au
