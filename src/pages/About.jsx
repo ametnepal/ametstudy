@@ -52,7 +52,7 @@ const About = () => {
                     
                     <PrimaryHeading text={storySection.title} className="mb-10" />
                     
-                    <div className="mb-10 prose prose-lg">
+                    {/* <div className="mb-10 prose prose-lg">
                         <p className="mb-6">
                             <strong>AMET Study</strong> operates as the 
                             <strong> South Asia Regional Office</strong> headquartered in 
@@ -102,6 +102,54 @@ const About = () => {
                             accessible and achievable for every student in the region, backed by 
                             the expertise and resources of both our local team in 
                             <strong> Kathmandu</strong> and our global network through 
+                            <strong> AMET Australia</strong>.
+                        </p>
+                    </div> */}
+
+                    <div className="mb-10 prose prose-lg">
+                        <p className="mb-6">
+                            <strong>AMET Study</strong> operates as a leading international education consultancy
+                            headquartered in <strong>Kathmandu, Nepal</strong>. With over
+                            <strong> 32 years of experience</strong>, we have built a strong reputation as a
+                            trusted partner for Nepali students seeking global education opportunities.
+                        </p>
+                        
+                        <p className="mb-6">
+                            While our parent company, <strong>AMET Education & Migration</strong>, is based in
+                            <strong> Australia</strong>, our <strong>Kathmandu office</strong> serves as the
+                            primary center for supporting students from across Nepal. This allows us to combine
+                            in-depth local understanding with international expertise and global institutional
+                            networks.
+                        </p>
+                        
+                        <p className="mb-6">
+                            We deliver comprehensive <strong>education consultancy services</strong> to
+                            <strong> students throughout Nepal</strong>, offering complete guidance from career
+                            counseling and course selection to university admissions, visa processing, and
+                            pre-departure preparation. Our counselors understand the Nepali education system and
+                            the aspirations of students from diverse academic backgrounds.
+                        </p>
+                        
+                        <p className="mb-6">
+                            Our results reflect our commitment to quality:
+                            <strong> 85,000+ students successfully placed</strong>,
+                            <strong> a 95% visa success rate</strong>, and active collaborations with
+                            <strong> over 100 universities worldwide</strong>. These milestones highlight our
+                            dedication to helping Nepali students achieve their international education goals.
+                        </p>
+                        
+                        <p className="mb-6">
+                            The <strong>Kathmandu office</strong> provides personalized counseling, manages
+                            university partnerships, organizes education fairs across Nepal, conducts test
+                            preparation programs, and offers visa documentation support tailored specifically to
+                            Nepali student requirements.
+                        </p>
+                        
+                        <p>
+                            As we continue to support students across <strong>Nepal</strong>, our mission remains
+                            clear: to make quality international education accessible, transparent, and achievable
+                            for every Nepali student—backed by our experienced local team in
+                            <strong> Kathmandu</strong> and the global strength of
                             <strong> AMET Australia</strong>.
                         </p>
                     </div>

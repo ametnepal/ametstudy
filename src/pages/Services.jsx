@@ -19,7 +19,7 @@ const Services = () => {
             
             overseasStudentHealthCover: {
                 key: "Overseas Student Health Cover (OSHC) for International Students",
-                value: "Secure compliant health insurance for your study visa with our expert OSHC guidance. We help students from Nepal, India, Bangladesh, and Sri Lanka compare and select the best overseas student health cover plans, ensuring you meet all visa requirements and have continuous medical protection throughout your time studying in Australia, Canada, the UK, and other destinations.",
+                value: "Secure compliant health insurance for your study visa with our expert OSHC guidance. We help students from Nepal, compare and select the best overseas student health cover plans, ensuring you meet all visa requirements and have continuous medical protection throughout your time studying in Australia, Canada, the UK, and other destinations.",
                 icon: <HeartPulse size={35} />
             },
             

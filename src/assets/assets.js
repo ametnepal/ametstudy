@@ -43,6 +43,7 @@ import apply_hero from './ApplyNow/apply_now_hero.jpg';
 
 import operating_countries from './Home/operating_countries.png';
 import operating_countries_background from './Home/operating_countries_background.jpg';
+import nepal_map from './Home/nepal_map.png';
 import nepal_flag from './Home/nepal_flag.png';
 import india_flag from './Home/india_flag.png';
 import bangladesh_flag from './Home/bangladesh_flag.png';
@@ -75,6 +76,7 @@ const homeAssets = {
 
   operating_countries,
   operating_countries_background,
+  nepal_map,
   nepal_flag,
   india_flag,
   bangladesh_flag,

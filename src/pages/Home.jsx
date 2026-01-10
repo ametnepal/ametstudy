@@ -127,7 +127,8 @@ const Home = () => {
                         Expert Advice. Tailored Support. Proven Results.
                     </h3>
                     <p className="text-md">
-                        AMET Education is a trusted, award-winning international study and migration agency, delivering over 30+ years of proven experience and student success. Through this branch, we deliver trusted services to students across <strong>India, Bangladesh, Sri Lanka, and Nepal.</strong>
+                        AMET Education is a trusted, award-winning international study and migration agency, delivering over 30+ years of proven experience and student success. 
+                        {/* Through this branch, we deliver trusted services to students across <strong>India, Bangladesh, Sri Lanka, and Nepal.</strong> */}
                     </p>
                     <h3 className="mt-10 text-2xl font-semibold">
                         Start Your Journey with AMET Today!
@@ -182,15 +183,15 @@ const Home = () => {
 
             <section className="w-full mt-16">
                 <div className="max-w-6xl px-5 py-8 mx-auto md:py-10">
-                    <PrimaryHeading text="AMET Education & Migration - South Asia Regional Office" className="mb-10 md:mb-14" />
+                    <PrimaryHeading text="AMET Education & Migration - Nepal Office" className="mb-10 md:mb-14" />
                     <p className="leading-relaxed">
-                        <strong>AMET Education & Migration’s South Asia Regional Office</strong>, located in <strong>Kathmandu, Nepal</strong>, is a leading <strong>international education and migration consultancy</strong> serving students from <strong>Nepal, India, Bangladesh, and Sri Lanka</strong>. With over <strong>30 years of global experience</strong>, AMET Education provides reliable, end-to-end support for students planning to <strong>study, live, and work abroad</strong>, particularly in <strong>Australia</strong>.
+                        <strong>AMET Education & Migration’s Nepal Office</strong>, located in <strong>Kathmandu, Nepal</strong>, is a leading <strong>international education and migration consultancy</strong> serving students from <strong>Nepal</strong>. With over <strong>30 years of global experience</strong>, AMET Education provides reliable, end-to-end support for students planning to <strong>study, live, and work abroad</strong>, particularly in <strong>Australia</strong>.
                         <br /><br />
-                        Strategically based in Kathmandu, the South Asia Regional Office combines strong <strong>local expertise in South Asia</strong> with AMET Education’s <strong>award-winning international standards</strong>. Our experienced counsellors guide students through every stage of the study-abroad process, ensuring clarity, transparency, and informed decision-making.
+                        Strategically based in Kathmandu, the Nepal Office combines strong <strong>local expertise in Nepal</strong> with AMET Education’s <strong>award-winning international standards</strong>. Our experienced counsellors guide students through every stage of the study-abroad process, ensuring clarity, transparency, and informed decision-making.
                         <br /><br />
                         The office offers comprehensive services including <strong>study abroad counselling, course and university selection, application processing, student visa assistance, migration guidance, pre-departure briefings, and post-arrival support</strong>. Each service is delivered in compliance with international education and migration regulations, helping students navigate complex procedures with confidence.
                         <br /><br />
-                        Committed to ethical practices and long-term student success, <strong>AMET Education & Migration in Kathmandu</strong> continues to support aspiring students across the <strong>South Asian region</strong> in achieving their global education and career goals through trusted guidance and professional expertise.
+                        Committed to ethical practices and long-term student success, <strong>AMET Education & Migration in Kathmandu</strong> continues to support aspiring students across <strong>Nepal</strong> in achieving their global education and career goals through trusted guidance and professional expertise.
                     </p>
                 </div>
             </section>
@@ -248,7 +249,7 @@ const Home = () => {
                 </div>
             </section>
 
-            <section 
+            {/* <section 
                 className="relative w-full py-8 md:py-12 lg:py-16"
                 style={{ 
                     backgroundImage: `url(${homeAssets.operating_countries_background})`, 
@@ -306,7 +307,90 @@ const Home = () => {
                         />
                     </div>
                 </div>
+            </section> */}
+
+            <section 
+                className="relative w-full py-8 md:py-12 lg:py-16"
+                style={{ 
+                    backgroundImage: `url(${homeAssets.operating_countries_background})`, 
+                    backgroundSize: 'cover', 
+                    backgroundPosition: 'center',
+                    backgroundRepeat: 'no-repeat',
+                    backgroundAttachment: 'fixed'
+                }}
+            >
+                <div className="absolute top-0 w-full h-full bg-black/40"></div>
+
+                <div className="max-w-full px-4 py-8 mx-auto sm:max-w-2xl md:max-w-4xl lg:max-w-6xl sm:px-6 md:px-8 md:py-10">
+                    <div className="flex flex-col items-center justify-between md:flex-row">
+
+                        {/* Content */}
+                        <section className="z-10 w-full mb-8 md:w-2/3 md:mb-0 md:mr-8">
+                            <h1 className="mb-4 text-3xl font-bold text-white sm:text-4xl md:text-5xl">
+                                Serving Students <br />
+                                <span className="text-primary-color">Across Nepal</span>
+                            </h1>
+
+                            <h2 className="mb-6 text-lg font-semibold text-white sm:mb-8 sm:text-xl md:text-2xl">
+                                Trusted Education & Migration Guidance for Nepali Students
+                            </h2>
+
+                            <p className="mb-6 text-sm leading-relaxed text-white sm:text-base">
+                                From our headquarters in Kathmandu, AMET Education & Migration provides
+                                comprehensive international education and migration support exclusively
+                                for students across Nepal. Our team offers personalized counselling,
+                                university admissions assistance, visa processing, and pre-departure
+                                support tailored to the needs of Nepali students aspiring to study abroad.
+                            </p>
+
+                            {/* <ul className="grid grid-cols-2 gap-3 font-medium text-white sm:grid-cols-3 sm:gap-4">
+                                <li className="flex items-center text-sm sm:text-base">
+                                    <img src={homeAssets.nepal_flag} alt="Kathmandu" className="h-4 mr-2 sm:h-5" />
+                                    Kathmandu Valley
+                                </li>
+                                <li className="flex items-center text-sm sm:text-base">
+                                    <img src={homeAssets.nepal_flag} alt="Pokhara" className="h-4 mr-2 sm:h-5" />
+                                    Pokhara
+                                </li>
+                                <li className="flex items-center text-sm sm:text-base">
+                                    <img src={homeAssets.nepal_flag} alt="Chitwan" className="h-4 mr-2 sm:h-5" />
+                                    Chitwan
+                                </li>
+                                <li className="flex items-center text-sm sm:text-base">
+                                    <img src={homeAssets.nepal_flag} alt="Butwal" className="h-4 mr-2 sm:h-5" />
+                                    Butwal
+                                </li>
+                                <li className="flex items-center text-sm sm:text-base">
+                                    <img src={homeAssets.nepal_flag} alt="Dharan" className="h-4 mr-2 sm:h-5" />
+                                    Dharan
+                                </li>
+                                <li className="flex items-center text-sm sm:text-base">
+                                    <img src={homeAssets.nepal_flag} alt="Nationwide" className="h-4 mr-2 sm:h-5" />
+                                    Nationwide Support
+                                </li>
+                            </ul> */}
+
+                            <button className="mt-10">
+                                <Link 
+                                    to="/book-meeting" 
+                                    className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color"
+                                >
+                                    Book A Free Consultation
+                                </Link>
+                            </button>
+                        </section>
+
+                        {/* Image */}
+                        <img 
+                            src={homeAssets.nepal_map} 
+                            alt="Nepal Service Coverage" 
+                            className="w-full max-w-xs mt-6 drop-shadow-lg sm:max-w-sm md:max-w-md lg:max-w-lg md:w-1/3 md:mt-0 md:ml-4 lg:ml-8" 
+                        />
+
+                    </div>
+                </div>
             </section>
+
 
             <section className="w-full py-12 md:py-16 lg:py-20">
                 <div className="container px-4 mx-auto">

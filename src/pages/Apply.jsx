@@ -120,6 +120,7 @@ const Apply = () => {
         
         if (Object.keys(validationErrors).length === 0) {
             console.log('Form submitted:', formData);
+            
             setIsSubmitted(true);
             // Submit to your backend here
         } else {

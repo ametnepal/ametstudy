@@ -20,27 +20,27 @@ const OperatingCountries = () => {
                 image: operatingCountriesAssets.nepal_thumbnail,
                 description: "As our home base in Kathmandu, we provide comprehensive study abroad counseling for Nepalese students with specialized support for Australian and Canadian education pathways, financial documentation, and pre-departure orientation."
             },
-            {
-                id: "india",
-                name: "India",
-                flag: homeAssets.india_flag,
-                image: operatingCountriesAssets.india_thumbnail,
-                description: "Serving major cities across India, we specialize in engineering, IT, and healthcare pathways with IELTS/PTE coaching centers and corporate university partnerships for Indian students."
-            },
-            {
-                id: "bangladesh",
-                name: "Bangladesh",
-                flag: homeAssets.bangladesh_flag,
-                image: operatingCountriesAssets.bangladesh_thumbnail,
-                description: "Providing targeted support for Bangladeshi scholarship applicants and healthcare professionals, with specialized guidance for students from Dhaka, Chittagong, and across Bangladesh."
-            },
-            {
-                id: "sri-lanka",
-                name: "Sri Lanka",
-                flag: homeAssets.srilanka_flag,
-                image: operatingCountriesAssets.srilanka_thumbnail,
-                description: "Specialized support for Sri Lankan students in healthcare, tourism, and engineering fields, serving students from Colombo, Kandy, and across the island nation."
-            }
+            // {
+            //     id: "india",
+            //     name: "India",
+            //     flag: homeAssets.india_flag,
+            //     image: operatingCountriesAssets.india_thumbnail,
+            //     description: "Serving major cities across India, we specialize in engineering, IT, and healthcare pathways with IELTS/PTE coaching centers and corporate university partnerships for Indian students."
+            // },
+            // {
+            //     id: "bangladesh",
+            //     name: "Bangladesh",
+            //     flag: homeAssets.bangladesh_flag,
+            //     image: operatingCountriesAssets.bangladesh_thumbnail,
+            //     description: "Providing targeted support for Bangladeshi scholarship applicants and healthcare professionals, with specialized guidance for students from Dhaka, Chittagong, and across Bangladesh."
+            // },
+            // {
+            //     id: "sri-lanka",
+            //     name: "Sri Lanka",
+            //     flag: homeAssets.srilanka_flag,
+            //     image: operatingCountriesAssets.srilanka_thumbnail,
+            //     description: "Specialized support for Sri Lankan students in healthcare, tourism, and engineering fields, serving students from Colombo, Kandy, and across the island nation."
+            // }
         ]
     };
     return (

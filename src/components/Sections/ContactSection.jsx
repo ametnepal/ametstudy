@@ -4,7 +4,7 @@ import { Mail, MapPin, Phone } from "lucide-react"
 import { TailSpin } from "react-loader-spinner";
 
 const ContactSection = ({ background }) => {
-    const [form, setForm] = useState({ name: "", email: "", phone: "", nationality: "", message: "" });
+    const [form, setForm] = useState({ name: "", email: "", countryCode: "+977", phone: "", nationality: "", message: "" });
     const [isDisabled, setIsDisabled] = useState(false);
 
     const handleChange = (e) => {
@@ -86,12 +86,12 @@ const ContactSection = ({ background }) => {
 
                                 <div className="relative">
                                     <div className="absolute top-0 bottom-0 left-0 flex items-center pl-3">
-                                        <select className="h-full text-gray-600 bg-transparent border-0 focus:outline-none">
-                                            <option>+977</option>
-                                            <option>+91</option>
-                                            <option>+880</option>
-                                            <option>+94</option>
-                                            <option>+1</option>
+                                        <select name="countryCode" onChange={handleChange} defaultValue="+977" className="h-full text-gray-600 bg-transparent border-0 focus:outline-none">
+                                            <option value="+977">+977</option>
+                                            {/* <option value="+91">+91</option>
+                                            <option value="+880">+880</option>
+                                            <option value="+94">+94</option>
+                                            <option value="+1">+1</option> */}
                                         </select>
                                         <span className="mx-2 text-gray-400">|</span>
                                     </div>
@@ -118,9 +118,9 @@ const ContactSection = ({ background }) => {
                                     >
                                         <option value="" disabled hidden>Select Nationality</option>
                                         <option value="Nepal">Nepal</option>
-                                        <option value="India">India</option>
+                                        {/* <option value="India">India</option>
                                         <option value="Bangladesh">Bangladesh</option>
-                                        <option value="Sri Lanka">Sri Lanka</option>
+                                        <option value="Sri Lanka">Sri Lanka</option> */}
                                     </select>
                                     
                                     <div className="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
