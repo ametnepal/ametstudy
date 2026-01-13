@@ -91,6 +91,21 @@ const Home = () => {
             name: 'Australian Catholic University',
             logo: logos.acu_logo,
             url: 'https://www.acu.edu.au/'
+        },
+        {
+            name: 'James Cook University',
+            logo: logos.jcu_logo,
+            url: 'https://www.jcu.edu.au/'
+        },
+        {
+            name: 'University of Tasmania',
+            logo: logos.university_of_tasmania_logo,
+            url: 'https://www.utas.edu.au/'
+        },
+        {
+            name: 'Sarina Russo Institute',
+            logo: logos.sarina_russo_logo,
+            url: 'https://www.sri.edu.au/'
         }
     ]
 

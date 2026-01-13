@@ -57,6 +57,9 @@ import qut_logo from './Logos/qut_logo.jpg';
 import RMIT_logo from './Logos/RMIT_logo.png';
 import southern_cross_logo from './Logos/southern_cross_logo.png';
 import university_of_queensland_logo from './Logos/university_of_queensland_logo.png';
+import jcu_logo from './Logos/jcu_logo.png';
+import university_of_tasmania_logo from './Logos/university_of_tasmania_logo.png';
+import sarina_russo_logo from './Logos/sarina_russo_logo.png';
 
 import deakin_certificate from './Certificates/deakin_certificate.jpeg';
 import griffith_certificate from './Certificates/griffith_certificate.jpeg';
@@ -149,7 +152,10 @@ const logos = {
   qut_logo,
   RMIT_logo,
   southern_cross_logo,
-  university_of_queensland_logo
+  university_of_queensland_logo,
+  jcu_logo,
+  university_of_tasmania_logo,
+  sarina_russo_logo
 }
 
 const certificates = [
