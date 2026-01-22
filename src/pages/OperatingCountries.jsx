@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import { homeAssets, operatingCountriesAssets } from "../assets/assets";
 import Hero from "../components/Hero";
 import PrimaryHeading from "../components/PrimaryHeading";
@@ -44,56 +45,66 @@ const OperatingCountries = () => {
         ]
     };
     return (
-        <div>
-            <Hero heading={heroContent.headline} backgroundImage={operatingCountriesAssets.operating_countries_hero} />
+        <>
+            <Helmet>
+                <title>Countries We Serve | Study Abroad Destinations</title>
 
-            <section className="w-full py-10">
-                <div className="max-w-6xl mx-auto">
-                    <PrimaryHeading text={operatingCountriesData.title} />
-                    <div className="mb-16">
-                        <p className="mx-5 mb-10">
-                            {operatingCountriesData.description}
-                        </p>
+                <meta
+                    name="description"
+                    content="Discover the countries we operate in for study abroad and migration including Australia and New Zealand with expert local support."
+                />
+            </Helmet>
+            <main>
+                <Hero heading={heroContent.headline} backgroundImage={operatingCountriesAssets.operating_countries_hero} />
 
-                        <div className="space-y-8 lg:space-y-12">
-                            {operatingCountriesData.countries.map((country, index) => (
-                                <div 
-                                    key={index}
-                                    className={`group flex flex-col lg:flex-row items-center gap-8 lg:gap-12 p-6 lg:p-8 rounded-3xl bg-white hover:bg-gray-50/50 transition-all duration-300 ${
-                                    index % 2 === 1 ? 'lg:flex-row-reverse' : ''
-                                    }`}
-                                >
-                                    <div className="w-full lg:w-1/2">
-                                        <div 
-                                            className="relative h-64 overflow-hidden rounded-md shadow-lg lg:h-80"
-                                        >
+                <section className="w-full py-10">
+                    <div className="max-w-6xl mx-auto">
+                        <PrimaryHeading text={operatingCountriesData.title} />
+                        <div className="mb-16">
+                            <p className="mx-5 mb-10">
+                                {operatingCountriesData.description}
+                            </p>
+
+                            <div className="space-y-8 lg:space-y-12">
+                                {operatingCountriesData.countries.map((country, index) => (
+                                    <div 
+                                        key={index}
+                                        className={`group flex flex-col lg:flex-row items-center gap-8 lg:gap-12 p-6 lg:p-8 rounded-3xl bg-white hover:bg-gray-50/50 transition-all duration-300 ${
+                                        index % 2 === 1 ? 'lg:flex-row-reverse' : ''
+                                        }`}
+                                    >
+                                        <div className="w-full lg:w-1/2">
                                             <div 
-                                                className="absolute inset-0 transition-transform duration-700 bg-center bg-cover group-hover:scale-110"
-                                                style={{ backgroundImage: `url(${country.image})` }}
-                                            />
-                                            <div className="absolute p-3 top-4 right-4">
-                                                <img src={country.flag} alt="" className="w-5" />
+                                                className="relative h-64 overflow-hidden rounded-md shadow-lg lg:h-80"
+                                            >
+                                                <div 
+                                                    className="absolute inset-0 transition-transform duration-700 bg-center bg-cover group-hover:scale-110"
+                                                    style={{ backgroundImage: `url(${country.image})` }}
+                                                />
+                                                <div className="absolute p-3 top-4 right-4">
+                                                    <img src={country.flag} alt="" className="w-5" />
+                                                </div>
                                             </div>
                                         </div>
+                                        
+                                        <div className="relative w-full pl-4 border-l-4 border-primary-color lg:w-1/2">
+                                            <h3 className="relative mb-4 text-2xl font-bold w-fit lg:text-3xl">
+                                                {country.name}
+                                            </h3>
+                                            <p className="text-base leading-relaxed">
+                                                {country.description}
+                                            </p>
+                                        </div>
                                     </div>
-                                    
-                                    <div className="relative w-full pl-4 border-l-4 border-primary-color lg:w-1/2">
-                                        <h3 className="relative mb-4 text-2xl font-bold w-fit lg:text-3xl">
-                                            {country.name}
-                                        </h3>
-                                        <p className="text-base leading-relaxed">
-                                            {country.description}
-                                        </p>
-                                    </div>
-                                </div>
-                            ))}
+                                ))}
+                            </div>
                         </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <ContactSection background={"dark"} />
-        </div>
+                <ContactSection background={"dark"} />
+            </main>
+        </>
     )
 }
 

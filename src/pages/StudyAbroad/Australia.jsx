@@ -4,6 +4,7 @@ import Hero from "../../components/Hero";
 import PrimaryHeading from "../../components/PrimaryHeading";
 import ContactSection from "../../components/Sections/ContactSection";
 import ServiceCard from "../../components/ServiceCard";
+import { Helmet } from "react-helmet-async";
 
 const Australia = () => {
     const heroContent = {
@@ -66,66 +67,76 @@ const Australia = () => {
     ]
 
     return (
-        <div>
-            <Hero heading={heroContent.headline} backgroundImage={australiaAssets.australia_hero} />
+        <>
+            <Helmet>
+                <title>Study in Australia | Student Visa & University Guidance</title>
 
-            <section className="w-full py-10">
-                <div className="max-w-6xl mx-auto">
-                    <PrimaryHeading text={studyInAustraliaData.title} />
-                    <p className="mx-5">{studyInAustraliaData.description}</p>
+                <meta
+                    name="description"
+                    content="Plan your studies in Australia with expert consultants offering course selection, admissions, scholarships, and visa assistance."
+                />
+            </Helmet>
+            <main>
+                <Hero heading={heroContent.headline} backgroundImage={australiaAssets.australia_hero} />
 
-                    <div className="py-8 lg:py-12">
-                        <div className="px-4 mx-auto sm:px-6">
-                            <ul className="space-y-6 lg:space-y-8">
-                                {studyInAustraliaData.points.map((point, index) => (
-                                    <li 
-                                        key={index}
-                                        className="flex flex-col gap-4 p-5 transition-shadow duration-300 bg-white border border-gray-100 shadow-sm sm:flex-row lg:p-6 rounded-xl"
-                                    >
-                                        <div className="flex-shrink-0">
-                                            <div className="flex items-center justify-center w-12 h-12 text-lg font-bold text-white rounded-full lg:w-14 lg:h-14 bg-primary-color lg:text-xl">
-                                                {index + 1}
+                <section className="w-full py-10">
+                    <div className="max-w-6xl mx-auto">
+                        <PrimaryHeading text={studyInAustraliaData.title} />
+                        <p className="mx-5">{studyInAustraliaData.description}</p>
+
+                        <div className="py-8 lg:py-12">
+                            <div className="px-4 mx-auto sm:px-6">
+                                <ul className="space-y-6 lg:space-y-8">
+                                    {studyInAustraliaData.points.map((point, index) => (
+                                        <li 
+                                            key={index}
+                                            className="flex flex-col gap-4 p-5 transition-shadow duration-300 bg-white border border-gray-100 shadow-sm sm:flex-row lg:p-6 rounded-xl"
+                                        >
+                                            <div className="flex-shrink-0">
+                                                <div className="flex items-center justify-center w-12 h-12 text-lg font-bold text-white rounded-full lg:w-14 lg:h-14 bg-primary-color lg:text-xl">
+                                                    {index + 1}
+                                                </div>
                                             </div>
-                                        </div>
-                                        
-                                        <div className="flex-1">
-                                            <h3 className="mb-2 text-lg font-semibold text-gray-900 lg:text-xl">
-                                                {point.key}
-                                            </h3>
-                                            <p className="text-sm leading-relaxed text-gray-600 lg:text-base">
-                                                {point.value}
-                                            </p>
-                                        </div>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                        <div className="px-4 mx-auto sm:px-6">
-                            <h2 className="mt-10 text-3xl font-bold">We provide free consultation services to find the best course to match your education and financial needs.</h2>
-                            <Link 
-                                to={"/book-meeting"} 
-                                className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
-                            >
-                                Book An Online Appointment
-                            </Link>
+                                            
+                                            <div className="flex-1">
+                                                <h3 className="mb-2 text-lg font-semibold text-gray-900 lg:text-xl">
+                                                    {point.key}
+                                                </h3>
+                                                <p className="text-sm leading-relaxed text-gray-600 lg:text-base">
+                                                    {point.value}
+                                                </p>
+                                            </div>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                            <div className="px-4 mx-auto sm:px-6">
+                                <h2 className="mt-10 text-3xl font-bold">We provide free consultation services to find the best course to match your education and financial needs.</h2>
+                                <Link 
+                                    to={"/book-meeting"} 
+                                    className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
+                                >
+                                    Book An Online Appointment
+                                </Link>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <section className="w-full pb-10 bg-dark-section">
-                <div className="p-8 px-5 mx-auto max-w-8xl md:py-10">
-                    <PrimaryHeading text="What Do You Need Help With?" className="mb-10 md:mb-14" />
-                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 md:gap-6">
-                        {services.map((service, index) => (
-                            <ServiceCard key={index} service={service} index={index} />
-                        ))}
+                <section className="w-full pb-10 bg-dark-section">
+                    <div className="p-8 px-5 mx-auto max-w-8xl md:py-10">
+                        <PrimaryHeading text="What Do You Need Help With?" className="mb-10 md:mb-14" />
+                        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 md:gap-6">
+                            {services.map((service, index) => (
+                                <ServiceCard key={index} service={service} index={index} />
+                            ))}
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <ContactSection />
-        </div>
+                <ContactSection />
+            </main>
+        </>
     )
 }
 

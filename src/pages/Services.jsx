@@ -4,6 +4,7 @@ import Hero from "../components/Hero";
 import PrimaryHeading from "../components/PrimaryHeading";
 import { HandCoins, HeartPulse, HousePlus, Languages, Plane, ToolCase } from "lucide-react";
 import ContactSection from "../components/Sections/ContactSection";
+import { Helmet } from "react-helmet-async";
 
 const Services = () => {
     const heroContent = {
@@ -63,102 +64,112 @@ const Services = () => {
     };
     
     return (
-        <div>
-            <Hero heading={heroContent.headline} backgroundImage={servicesAssets.services_hero} />
+        <>
+            <Helmet>
+                <title>Education & Visa Services | Study Abroad Consultants</title>
 
-            <section className="w-full py-10">
-                <div className="max-w-6xl mx-auto">
-                    <PrimaryHeading text={ametServices.title} />
-                    <div className="mb-10 prose prose-lg">
-                        <p className="mx-5 mb-16">
-                            {ametServices.missionStatement}
-                        </p>
-                        {/* <p className="mb-6">
-                            <strong>AMET Study</strong> operates as the 
-                            <strong> South Asia Regional Office</strong> headquartered in 
-                            <strong> Kathmandu, Nepal</strong>. With over 
-                            <strong> 32 years of experience</strong> in the region, we have 
-                            established ourselves as the trusted education partner for students 
-                            across South Asia.
-                        </p>
-                        
-                        <p className="mb-6">
-                            While our parent company, <strong>AMET Education & Migration</strong>, is based in 
-                            <strong> Australia</strong>, our <strong>Kathmandu office </strong> 
-                            functions as the central hub for all <strong>South Asian operations</strong>. 
-                            This strategic location allows us to provide localized support while 
-                            leveraging international expertise and networks.
-                        </p>
-                        
-                        <p className="mb-6">
-                            We bring comprehensive <strong>education consultancy services </strong> 
-                            to <strong>students in South Asia</strong>, offering end-to-end 
-                            guidance from initial counseling to post-arrival support. Our team 
-                            specializes in working with students from 
-                            <strong> Nepal, India, Bangladesh, and Sri Lanka</strong>, 
-                            understanding their unique academic backgrounds and aspirations.
-                        </p>
-                        
-                        <p className="mb-6">
-                            Our track record speaks for itself: 
-                            <strong> 85,000+ students successfully placed</strong>, 
-                            <strong> 95% visa success rate</strong>, and partnerships with 
-                            <strong> 100+ universities worldwide</strong>. These achievements 
-                            are a testament to our commitment to excellence in serving the 
-                            South Asian student community.
-                        </p>
-                        
-                        <p className="mb-6">
-                            The <strong>Kathmandu office</strong> not only handles student 
-                            counseling but also manages university partnerships, organizes 
-                            education fairs, conducts test preparation programs, and provides 
-                            visa documentation support specifically tailored for South Asian 
-                            requirements.
-                        </p>
-                        
-                        <p>
-                            As we continue to grow our presence in <strong>South Asia</strong>, 
-                            our mission remains clear: to make quality international education 
-                            accessible and achievable for every student in the region, backed by 
-                            the expertise and resources of both our local team in 
-                            <strong> Kathmandu</strong> and our global network through 
-                            <strong> AMET Australia</strong>.
-                        </p> */}
-                    
+                <meta
+                    name="description"
+                    content="Explore our study abroad services including university admissions, visa processing, scholarships, and migration consultation."
+                />
+            </Helmet>
+            <main>
+                <Hero heading={heroContent.headline} backgroundImage={servicesAssets.services_hero} />
 
-                        <div className="px-4 sm:px-6 lg:px-8">
-                            <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
-                                {Object.entries(ametServices.services).map(([serviceKey, serviceData]) => (
-                                    <div 
-                                        key={serviceKey} 
-                                        className="flex flex-col items-start gap-5 p-5 transition-all duration-300 bg-white border rounded-sm border-primary-color group sm:flex-row sm:p-6 lg:p-7 hover:border-gray-200 hover:shadow-sm"
-                                    >
-                                        <div className="flex items-center justify-center flex-shrink-0 w-12 h-12 transition-colors duration-300 rounded-md sm:w-14 sm:h-14 lg:w-16 lg:h-16 bg-primary-color/5 text-primary-color group-hover:bg-primary-color/10">
-                                            {serviceData.icon}
+                <section className="w-full py-10">
+                    <div className="max-w-6xl mx-auto">
+                        <PrimaryHeading text={ametServices.title} />
+                        <div className="mb-10 prose prose-lg">
+                            <p className="mx-5 mb-16">
+                                {ametServices.missionStatement}
+                            </p>
+                            {/* <p className="mb-6">
+                                <strong>AMET Study</strong> operates as the 
+                                <strong> South Asia Regional Office</strong> headquartered in 
+                                <strong> Kathmandu, Nepal</strong>. With over 
+                                <strong> 32 years of experience</strong> in the region, we have 
+                                established ourselves as the trusted education partner for students 
+                                across South Asia.
+                            </p>
+                            
+                            <p className="mb-6">
+                                While our parent company, <strong>AMET Education & Migration</strong>, is based in 
+                                <strong> Australia</strong>, our <strong>Kathmandu office </strong> 
+                                functions as the central hub for all <strong>South Asian operations</strong>. 
+                                This strategic location allows us to provide localized support while 
+                                leveraging international expertise and networks.
+                            </p>
+                            
+                            <p className="mb-6">
+                                We bring comprehensive <strong>education consultancy services </strong> 
+                                to <strong>students in South Asia</strong>, offering end-to-end 
+                                guidance from initial counseling to post-arrival support. Our team 
+                                specializes in working with students from 
+                                <strong> Nepal, India, Bangladesh, and Sri Lanka</strong>, 
+                                understanding their unique academic backgrounds and aspirations.
+                            </p>
+                            
+                            <p className="mb-6">
+                                Our track record speaks for itself: 
+                                <strong> 85,000+ students successfully placed</strong>, 
+                                <strong> 95% visa success rate</strong>, and partnerships with 
+                                <strong> 100+ universities worldwide</strong>. These achievements 
+                                are a testament to our commitment to excellence in serving the 
+                                South Asian student community.
+                            </p>
+                            
+                            <p className="mb-6">
+                                The <strong>Kathmandu office</strong> not only handles student 
+                                counseling but also manages university partnerships, organizes 
+                                education fairs, conducts test preparation programs, and provides 
+                                visa documentation support specifically tailored for South Asian 
+                                requirements.
+                            </p>
+                            
+                            <p>
+                                As we continue to grow our presence in <strong>South Asia</strong>, 
+                                our mission remains clear: to make quality international education 
+                                accessible and achievable for every student in the region, backed by 
+                                the expertise and resources of both our local team in 
+                                <strong> Kathmandu</strong> and our global network through 
+                                <strong> AMET Australia</strong>.
+                            </p> */}
+                        
+
+                            <div className="px-4 sm:px-6 lg:px-8">
+                                <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
+                                    {Object.entries(ametServices.services).map(([serviceKey, serviceData]) => (
+                                        <div 
+                                            key={serviceKey} 
+                                            className="flex flex-col items-start gap-5 p-5 transition-all duration-300 bg-white border rounded-sm border-primary-color group sm:flex-row sm:p-6 lg:p-7 hover:border-gray-200 hover:shadow-sm"
+                                        >
+                                            <div className="flex items-center justify-center flex-shrink-0 w-12 h-12 transition-colors duration-300 rounded-md sm:w-14 sm:h-14 lg:w-16 lg:h-16 bg-primary-color/5 text-primary-color group-hover:bg-primary-color/10">
+                                                {serviceData.icon}
+                                            </div>
+                                            
+                                            <div className="flex-1">
+                                                <h3 className="mb-2 text-lg font-semibold text-gray-900 sm:mb-3 sm:text-xl">
+                                                    {serviceData.key}
+                                                </h3>
+                                                <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
+                                                    {serviceData.value}
+                                                </p>
+                                            </div>
                                         </div>
-                                        
-                                        <div className="flex-1">
-                                            <h3 className="mb-2 text-lg font-semibold text-gray-900 sm:mb-3 sm:text-xl">
-                                                {serviceData.key}
-                                            </h3>
-                                            <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
-                                                {serviceData.value}
-                                            </p>
-                                        </div>
-                                    </div>
-                                ))}
+                                    ))}
+                                </div>
                             </div>
                         </div>
-                    </div>
 
-                    <div className="sr-only" aria-hidden="true">
-                        
+                        <div className="sr-only" aria-hidden="true">
+                            
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <ContactSection background={"dark"} />
-        </div>
+                <ContactSection background={"dark"} />
+            </main>
+        </>
     )
 }
 

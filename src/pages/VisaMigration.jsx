@@ -9,6 +9,7 @@ import 'swiper/css/pagination';
 import 'swiper/css/autoplay';
 import { Autoplay } from "swiper/modules";
 import ContactSection from "../components/Sections/ContactSection";
+import { Helmet } from "react-helmet-async";
 
 const VisaMigration = () => {
     const heroContent = {
@@ -121,132 +122,143 @@ const VisaMigration = () => {
     ]
     
     return (
-        <div>
-            <Hero heading={heroContent.headline} backgroundImage={visaMigrationAssets.visa_migration_hero}>
-                <button className="mt-5">
-                    <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
-                        Book A Free Consultation
-                    </Link>
-                </button>
-            </Hero>
+        <>
+            <Helmet>
+                <title>Student Visa & Migration Services | Expert Consultants</title>
 
-            <section className="w-full py-10">
-                <div className="max-w-6xl mx-auto">
-                    <PrimaryHeading text={migrateToAustraliaData.title} />
-                    <p className="mx-5 md:mx-0">{migrateToAustraliaData.description}</p>
-                    <div className="mx-5 md:mx-auto">
-                        <h2 className="mt-10 text-3xl font-bold">We efficiently navigate you through the complex Australian immigration rules and regulations and help you to achieve your immigration goals.</h2>
-                        <Link 
-                            to={"/book-meeting"} 
-                            className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
-                        >
-                            Book An Online Appointment
-                        </Link>
-                    </div>
-                </div>
-            </section>
-
-            <section className="w-full pb-10 bg-dark-section">
-                <div className="p-8 px-5 mx-auto max-w-7xl md:py-10">
-                    <PrimaryHeading text="What Do You Need Help With?" className="mb-10 md:mb-14" />
-                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-1 lg:grid-cols-3 md:gap-6">
-                        {visaServices.map((service, index) => (
-                            <ServiceCard key={index} service={service} index={index} />
-                        ))}
-                    </div>
-                </div>
-            </section>
+                <meta
+                    name="description"
+                    content="Professional student visa and migration services for Australia and New Zealand. Get guidance on documentation, GTE and PR pathways."
+                />
+            </Helmet>
             
-            <section className="w-full py-10">
-                <div className="max-w-6xl mx-auto">
-                    <PrimaryHeading text={"AMET Migration Agents and Visa Assitant"} />
-                    <p className="mx-5 mb-3 font-medium md:mx-0">{migrateToAustraliaData.migrationAgents[0].name}</p>
-                    <p className="mx-5 font-semibold md:mx-0">{migrateToAustraliaData.migrationAgents[0].title}</p>
-                    <p className="mx-5 mb-5 font-semibold md:mx-0">{migrateToAustraliaData.migrationAgents[0].maraNumber}</p>
-                    <p className="mx-5 md:mx-0">{migrateToAustraliaData.migrationAgents[0].bio}</p>
-                    {/* <div className="px-4 mx-auto sm:px-6">
-                        <h2 className="mt-10 text-3xl font-bold">We efficiently navigate you through the complex Australian immigration rules and regulations and help you to achieve your immigration goals.</h2>
-                        <Link 
-                            to={"/book-meeting"} 
-                            className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
-                        >
-                            Book An Online Appointment
+            <main>
+                <Hero heading={heroContent.headline} backgroundImage={visaMigrationAssets.visa_migration_hero}>
+                    <button className="mt-5">
+                        <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
+                            Book A Free Consultation
                         </Link>
-                    </div> */}
-                </div>
-            </section>
+                    </button>
+                </Hero>
 
-            <section className="w-full py-10 md:py-14 lg:py-16">
-                <div className="container px-5">
-                    <PrimaryHeading text="Our Key University Partners" className="mb-6 text-center md:mb-10" />
-                    <div>
-                        <Swiper
-                            modules={[Autoplay]}
-                            spaceBetween={24}
-                            slidesPerView={1}
-                            centeredSlides={false}
-                            loop={true}
-                            autoplay={{
-                                delay: 3000,
-                                disableOnInteraction: false,
-                                pauseOnMouseEnter: false,
-                            }}
-                            breakpoints={{
-                                640: {
-                                    slidesPerView: 2,
-                                    centeredSlides: false,
-                                    spaceBetween: 16,
-                                },
-                                768: {
-                                    slidesPerView: 3,
-                                    centeredSlides: false,
-                                    spaceBetween: 20,
-                                },
-                                1024: {
-                                    slidesPerView: 4,
-                                    centeredSlides: false,
-                                    spaceBetween: 24,
-                                },
-                                1280: {
-                                    slidesPerView: 5,
-                                    centeredSlides: true,
-                                    spaceBetween: 24,
-                                },
-                            }}
-                            speed={500}
-                            grabCursor={true}
-                            className="mySwiper"
-                        >
-                            {
-                                universities.map((university, index) => (
-                                    <SwiperSlide key={index} className="flex items-center justify-center p-4 transition-colors duration-300 bg-white border border-gray-200 hover:border-primary-color">
-                                        <a
-                                            href={university.url}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="flex flex-col items-center justify-center w-full h-full p-4 space-y-3"
-                                        >
-                                            <div className="flex items-center justify-center w-32 h-16">
-                                                <img
-                                                    src={university.logo}
-                                                    alt={university.name}
-                                                    className="object-contain max-w-full max-h-full"
-                                                />
-                                            </div>
-                                            <span className="text-sm font-medium text-center text-gray-600">
-                                                {university.name}
-                                            </span>
-                                        </a>
-                                    </SwiperSlide>
-                                ))
-                            }
-                        </Swiper>
+                <section className="w-full py-10">
+                    <div className="max-w-6xl mx-auto">
+                        <PrimaryHeading text={migrateToAustraliaData.title} />
+                        <p className="mx-5 md:mx-0">{migrateToAustraliaData.description}</p>
+                        <div className="mx-5 md:mx-auto">
+                            <h2 className="mt-10 text-3xl font-bold">We efficiently navigate you through the complex Australian immigration rules and regulations and help you to achieve your immigration goals.</h2>
+                            <Link 
+                                to={"/book-meeting"} 
+                                className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
+                            >
+                                Book An Online Appointment
+                            </Link>
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <ContactSection />
-        </div>
+                <section className="w-full pb-10 bg-dark-section">
+                    <div className="p-8 px-5 mx-auto max-w-7xl md:py-10">
+                        <PrimaryHeading text="What Do You Need Help With?" className="mb-10 md:mb-14" />
+                        <div className="grid grid-cols-1 gap-4 sm:grid-cols-1 lg:grid-cols-3 md:gap-6">
+                            {visaServices.map((service, index) => (
+                                <ServiceCard key={index} service={service} index={index} />
+                            ))}
+                        </div>
+                    </div>
+                </section>
+                
+                <section className="w-full py-10">
+                    <div className="max-w-6xl mx-auto">
+                        <PrimaryHeading text={"AMET Migration Agents and Visa Assitant"} />
+                        <p className="mx-5 mb-3 font-medium md:mx-0">{migrateToAustraliaData.migrationAgents[0].name}</p>
+                        <p className="mx-5 font-semibold md:mx-0">{migrateToAustraliaData.migrationAgents[0].title}</p>
+                        <p className="mx-5 mb-5 font-semibold md:mx-0">{migrateToAustraliaData.migrationAgents[0].maraNumber}</p>
+                        <p className="mx-5 md:mx-0">{migrateToAustraliaData.migrationAgents[0].bio}</p>
+                        {/* <div className="px-4 mx-auto sm:px-6">
+                            <h2 className="mt-10 text-3xl font-bold">We efficiently navigate you through the complex Australian immigration rules and regulations and help you to achieve your immigration goals.</h2>
+                            <Link 
+                                to={"/book-meeting"} 
+                                className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
+                            >
+                                Book An Online Appointment
+                            </Link>
+                        </div> */}
+                    </div>
+                </section>
+
+                <section className="w-full py-10 md:py-14 lg:py-16">
+                    <div className="container px-5">
+                        <PrimaryHeading text="Our Key University Partners" className="mb-6 text-center md:mb-10" />
+                        <div>
+                            <Swiper
+                                modules={[Autoplay]}
+                                spaceBetween={24}
+                                slidesPerView={1}
+                                centeredSlides={false}
+                                loop={true}
+                                autoplay={{
+                                    delay: 3000,
+                                    disableOnInteraction: false,
+                                    pauseOnMouseEnter: false,
+                                }}
+                                breakpoints={{
+                                    640: {
+                                        slidesPerView: 2,
+                                        centeredSlides: false,
+                                        spaceBetween: 16,
+                                    },
+                                    768: {
+                                        slidesPerView: 3,
+                                        centeredSlides: false,
+                                        spaceBetween: 20,
+                                    },
+                                    1024: {
+                                        slidesPerView: 4,
+                                        centeredSlides: false,
+                                        spaceBetween: 24,
+                                    },
+                                    1280: {
+                                        slidesPerView: 5,
+                                        centeredSlides: true,
+                                        spaceBetween: 24,
+                                    },
+                                }}
+                                speed={500}
+                                grabCursor={true}
+                                className="mySwiper"
+                            >
+                                {
+                                    universities.map((university, index) => (
+                                        <SwiperSlide key={index} className="flex items-center justify-center p-4 transition-colors duration-300 bg-white border border-gray-200 hover:border-primary-color">
+                                            <a
+                                                href={university.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="flex flex-col items-center justify-center w-full h-full p-4 space-y-3"
+                                            >
+                                                <div className="flex items-center justify-center w-32 h-16">
+                                                    <img
+                                                        src={university.logo}
+                                                        alt={university.name}
+                                                        className="object-contain max-w-full max-h-full"
+                                                    />
+                                                </div>
+                                                <span className="text-sm font-medium text-center text-gray-600">
+                                                    {university.name}
+                                                </span>
+                                            </a>
+                                        </SwiperSlide>
+                                    ))
+                                }
+                            </Swiper>
+                        </div>
+                    </div>
+                </section>
+
+                <ContactSection />
+            </main>
+        </>
     )
 }
 
