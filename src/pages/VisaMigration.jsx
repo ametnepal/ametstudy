@@ -135,7 +135,7 @@ const VisaMigration = () => {
             <main>
                 <Hero heading={heroContent.headline} backgroundImage={visaMigrationAssets.visa_migration_hero}>
                     <button className="mt-5">
-                        <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
+                        <Link rel="canonical" to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
                             Book A Free Consultation
                         </Link>
                     </button>
@@ -148,6 +148,7 @@ const VisaMigration = () => {
                         <div className="mx-5 md:mx-auto">
                             <h2 className="mt-10 text-3xl font-bold">We efficiently navigate you through the complex Australian immigration rules and regulations and help you to achieve your immigration goals.</h2>
                             <Link 
+                                rel="canonical"
                                 to={"/book-meeting"} 
                                 className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
                             >

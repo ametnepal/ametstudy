@@ -96,7 +96,7 @@ const NavBar = () => {
     return (
         <nav className="fixed top-0 z-20 flex items-center justify-between min-w-full px-4 py-4 font-medium bg-white border shadow-md md:sticky sm:px-5 xl:px-20 lg:py-5">
             
-            <Link to="/"><img src={logos.amet_logo} alt="AMET Study" className="w-28 lg:w-35" /></Link>
+            <Link rel="canonical" to="/"><img src={logos.amet_logo} alt="AMET Study" className="w-28 lg:w-35" /></Link>
             
             <div className="items-center hidden gap-10 lg:flex">
                 <ul className="relative flex gap-8 xl:gap-10">
@@ -110,6 +110,7 @@ const NavBar = () => {
                             >
                                 <div className="flex items-center gap-1 duration-200 cursor-pointer hover:text-primary-color">
                                     <Link 
+                                        rel="canonical"
                                         to={item.link}
                                         className="flex items-center gap-1 text-base whitespace-nowrap"
                                     >
@@ -137,6 +138,7 @@ const NavBar = () => {
                                         <div className="py-2">
                                             {item.items.map((subItem, subIndex) => (
                                                 <Link
+                                                    rel="canonical"
                                                     key={subIndex}
                                                     to={subItem.link}
                                                     className="block px-4 py-3 text-gray-700 transition-colors duration-200 hover:bg-primary-color hover:text-white"
@@ -154,6 +156,7 @@ const NavBar = () => {
                 </ul>
                 <button className="hidden px-4 py-2 text-base text-white transition-colors duration-200 rounded-sm bg-primary-color whitespace-nowrap hover:bg-red-700 lg:block">
                     <Link 
+                        rel="canonical"
                         to="/apply"
                     >
                         Apply Now
@@ -174,7 +177,7 @@ const NavBar = () => {
                 ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}
             `}>
                 <div className="flex items-center justify-between p-4 border-b">
-                    <Link to="/"><img src={logos.amet_logo} alt="AMET Study" className="w-28" /></Link>
+                    <Link rel="canonical" to="/"><img src={logos.amet_logo} alt="AMET Study" className="w-28" /></Link>
                     <button 
                         onClick={toggleMobileMenu}
                         className="p-2"
@@ -195,6 +198,7 @@ const NavBar = () => {
                                             onClick={() => handleMobileDropdown(item.name)}
                                         >
                                             <Link 
+                                                rel="canonical"
                                                 to={item.link}
                                                 className="text-lg font-medium"
                                                 onClick={closeAllMenus}
@@ -215,6 +219,7 @@ const NavBar = () => {
                                             <div className="py-2 pl-6 space-y-2">
                                                 {item.items.map((subItem, subIndex) => (
                                                     <Link
+                                                        rel="canonical"
                                                         key={subIndex}
                                                         to={subItem.link}
                                                         className="block px-2 py-3 text-gray-600 transition-colors duration-200 hover:text-primary-color"
@@ -228,6 +233,7 @@ const NavBar = () => {
                                     </>
                                 ) : (
                                     <Link
+                                        rel="canonical"
                                         to={item.link}
                                         className="block px-2 py-4 text-lg font-medium transition-colors duration-200 hover:text-primary-color"
                                         onClick={closeAllMenus}
@@ -240,6 +246,7 @@ const NavBar = () => {
                         
                         <li>
                             <Link 
+                                rel="canonical"
                                 to="/apply" 
                                 className="block w-full px-6 py-4 mt-10 text-lg font-medium text-center text-white transition-colors duration-200 rounded-sm bg-primary-color hover:bg-red-700"
                                 onClick={closeAllMenus}

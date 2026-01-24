@@ -145,25 +145,27 @@ const Home = () => {
                     style={{ backgroundImage: `url(${homeAssets.home_hero})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
                 >
                     <div className="absolute inset-0 min-h-screen opacity-90 bg-primary-color"></div>
-                    <div className="z-10 flex flex-col max-w-4xl gap-5 mx-5 mt-12 text-center text-white md:mt-0 md:mx-0">
-                        <h1 className="text-3xl font-bold leading-relaxed md:text-5xl lg:text-6xl">
-                            Explore World-Class Study Destinations
-                        </h1>
-                        <h3 className="text-lg font-semibold md:text-xl lg:text-2xl">
-                            Expert Advice. Tailored Support. Proven Results.
-                        </h3>
-                        <p className="text-md">
-                            AMET Education is a trusted, award-winning international study and migration agency, delivering over 30+ years of proven experience and student success. 
-                            {/* Through this branch, we deliver trusted services to students across <strong>India, Bangladesh, Sri Lanka, and Nepal.</strong> */}
-                        </p>
-                        <h3 className="mt-10 text-2xl font-semibold">
-                            Start Your Journey with AMET Today!
-                        </h3>
-                        <button className="mt-5">
-                            <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
-                                Book A Free Consultation
-                            </Link>
-                        </button>
+                    <div className="container z-10 flex flex-col max-w-4xl gap-5 mx-5 mt-12 text-center text-white md:mt-0 md:mx-0">
+                        <div>
+                            <h1 className="font-bold leading-relaxed ">
+                                <span className="block mb-2 text-3xl md:text-5xl lg:text-6xl">Explore World-Class Study Destinations</span><br />
+                                <span className="tont-semibold ext-lg md:text-xl lg:text-2xl">Expert Advice. Tailored Support. Proven Results.</span>
+                            </h1>
+                            <p className="text-md">
+                                AMET Education is a trusted, award-winning international study and migration agency, delivering over 30+ years of proven experience and student success. 
+                                {/* Through this branch, we deliver trusted services to students across <strong>India, Bangladesh, Sri Lanka, and Nepal.</strong> */}
+                            </p>
+                        </div>
+                        <div>
+                            <h3 className="mt-10 text-2xl font-semibold">
+                                Start Your Journey with AMET Today!
+                            </h3>
+                            <button className="mt-5">
+                                <Link rel="canonical" to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
+                                    Book A Free Consultation
+                                </Link>
+                            </button>
+                        </div>
                     </div>
                 </section>
 
@@ -267,7 +269,7 @@ const Home = () => {
                                 Take the first step towards your study abroad dreams. Book a free consultation with our experts today.
                             </p>
                             <button className="mt-5">
-                                <Link to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
+                                <Link rel="canonical" to="/book-meeting" className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color">
                                     Book A Free Consultation
                                 </Link>
                             </button>
@@ -398,6 +400,7 @@ const Home = () => {
 
                                 <button className="mt-10">
                                     <Link 
+                                        rel="canonical"
                                         to="/book-meeting" 
                                         className="px-6 py-3 text-lg font-medium rounded-sm bg-accent-color hover:opacity-80 text-secondary-color"
                                     >

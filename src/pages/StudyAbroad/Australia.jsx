@@ -113,6 +113,7 @@ const Australia = () => {
                             <div className="px-4 mx-auto sm:px-6">
                                 <h2 className="mt-10 text-3xl font-bold">We provide free consultation services to find the best course to match your education and financial needs.</h2>
                                 <Link 
+                                    rel="canonical"
                                     to={"/book-meeting"} 
                                     className="relative flex items-center justify-center gap-2 px-4 py-2 mt-5 font-medium transition duration-300 rounded-sm text-secondary-color w-fit bg-accent-color text-md"
                                 >

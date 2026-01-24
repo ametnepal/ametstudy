@@ -85,6 +85,7 @@ const Footer = () => {
                             {quickLinks.map((link, index) => (
                                 <li key={index}>
                                     <Link
+                                        rel="canonical"
                                         to={link.path}
                                         className="text-sm text-gray-300 transition-colors duration-200 hover:text-primary-color"
                                     >
@@ -104,6 +105,7 @@ const Footer = () => {
                             {studyDestinations.map((destination, index) => (
                                 <li key={index}>
                                     <Link
+                                        rel="canonical"
                                         to={destination.path}
                                         className="text-sm text-gray-300 transition-colors duration-200 hover:text-primary-color"
                                     >
@@ -175,6 +177,7 @@ const Footer = () => {
                     <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
                         {services.map((service, index) => (
                             <Link
+                                rel="canonical"
                                 key={index}
                                 to={service.path}
                                 className="p-3 text-center transition-colors duration-200 bg-gray-800 rounded-lg hover:bg-gray-700"
@@ -196,12 +199,14 @@ const Footer = () => {
                         
                         <div className="flex items-center space-x-6">
                             <Link 
+                                rel="canonical"
                                 to="/terms-conditions" 
                                 className="text-sm text-gray-400 transition-colors duration-200 hover:text-white"
                             >
                                 Terms & Conditions
                             </Link>
                             <Link 
+                                rel="canonical"
                                 to="/privacy-policy" 
                                 className="text-sm text-gray-400 transition-colors duration-200 hover:text-white"
                             >
@@ -216,6 +221,7 @@ const Footer = () => {
                                 XML Sitemap
                             </a>
                             <Link 
+                                rel="canonical"
                                 to="/sitemap" 
                                 className="text-sm text-gray-400 transition-colors duration-200 hover:text-white"
                             >

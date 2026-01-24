@@ -49,6 +49,7 @@ const SitemapPage = () => {
                                     {links.map((link) => (
                                         <li key={link.path}>
                                             <Link 
+                                                rel="canonical"
                                                 to={link.path}
                                                 className="text-gray-700 transition-colors hover:text-primary-color"
                                             >

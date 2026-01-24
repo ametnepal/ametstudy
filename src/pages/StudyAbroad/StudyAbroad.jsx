@@ -123,6 +123,7 @@ const StudyAbroad = () => {
                                                 </div> */}
 
                                                 <Link 
+                                                    rel="canonical"
                                                     to={country.link} 
                                                     className="relative flex items-center justify-center w-full min-w-full gap-2 px-4 py-2 mt-10 font-medium text-white transition duration-300 rounded-sm bg-primary-color text-md"
                                                 >
