@@ -21,11 +21,13 @@ const VisaMigration = () => {
         description: "Australia remains one of the world's strongest economies, attracting people globally for its diversity, amazing landscapes, and outstanding quality of life. The Australian Migration Program is open to anyone who meets the criteria set out in law, regardless of ethnic origin, gender, or religion. If you are a non-resident seeking the opportunity to live, study, and work in Australia, a range of visa pathways are available. Our service is designed to efficiently navigate you through Australia's complex immigration rules and regulations to help you achieve your migration goals.",
         migrationAgents: [
             {
-                name: "Brenton Roberts",
-                title: "Quality Assurance & Compliance Manager",
-                maraNumber: "MARA Number: 1803272",
-                bio: "Brenton graduated with a Bachelor of Science majoring in Psychology from University of Melbourne in 2007. He began working for AMET early in 2016 gaining experience in all areas of the international student application process. Making regular visits to AMET’s partner institutions and communicating with all members of the AMET team have provided insight into the international student experience in Australia. In 2017 Brenton studied a Graduate Certificate in Australian Migration Law and Practice at the Australian National University and was registered with the Office of the Migration Agents Registration Authority (MARA) in April 2018. Now Brenton spends a lot of his time contemplating the Education Services for Overseas Students (ESOS) Act and Genuine Temporary Entrant (GTE) statements.",
-                expertise: "Now, Brenton dedicates significant time to the intricacies of the Education Services for Overseas Students (ESOS) Act and Genuine Temporary Entrant (GTE) requirements."
+                "name": "James R. Palmer",
+                "title": "Quality Assurance & Compliance Manager | Registered Migration Agent",
+                "maraNumber": "MARA Number: 1804486",
+                "company": "Palmer Migration and Education Services",
+                "location": "Southport, Queensland, Australia",
+                "bio": "James is a Registered Migration Agent (MARA 1804486) and Quality Assurance & Compliance Manager at Palmer Migration and Education Services. He leads compliance, quality assurance, and regulatory interpretation for immigration and education service delivery, ensuring high standards across all visa and migration pathways. James oversees regulatory compliance with Australian migration frameworks, including student visa processes and broader immigration matters, applying up-to-date knowledge to support clients through streamlined and compliant application processes.",
+                "expertise": "James specialises in Australian visa regulation compliance, quality assurance in migration services, and interpretation of migration law for international students, skilled migrants, family visas, and citizenship pathways. He applies deep expertise to ensure regulatory adherence and optimal client outcomes within the Education Services for Overseas Students (ESOS) context and broader migration policy obligations."
             }
         ]
     };
@@ -67,7 +69,8 @@ const VisaMigration = () => {
         {
             name: 'Bond University',
             logo: logos.bond_logo,
-            url: 'https://www.bond.edu.au/'
+            url: 'https://www.bond.edu.au/',
+            cricosCode: '00017B'
         },
         {
             name: 'AEAS Australia',
@@ -77,47 +80,62 @@ const VisaMigration = () => {
         {
             name: 'University of Queensland',
             logo: logos.university_of_queensland_logo,
-            url: 'https://www.uq.edu.au/'
+            url: 'https://www.uq.edu.au/',
+            cricosCode: '00025B'
         },
         {
             name: 'RMIT University',
             logo: logos.RMIT_logo,
-            url: 'https://www.rmit.edu.au/'
+            url: 'https://www.rmit.edu.au/',
+            cricosCode: '00122A'
         },
         {
             name: 'Queensland University of Technology',
             logo: logos.qut_logo,
-            url: 'https://www.qut.edu.au/'
+            url: 'https://www.qut.edu.au/',
+            cricosCode: '00213J'
         },
         {
             name: 'Griffith University',
             logo: logos.griffith_logo,
-            url: 'https://www.griffith.edu.au/'
+            url: 'https://www.griffith.edu.au/',
+            cricosCode: '00233E'
         },
         {
             name: 'Southern Cross University',
             logo: logos.southern_cross_logo,
-            url: 'https://www.scu.edu.au/'
+            url: 'https://www.scu.edu.au/',
+            cricosCode: '01241G'
         },
         {
             name: 'Australian Catholic University',
             logo: logos.acu_logo,
-            url: 'https://www.acu.edu.au/'
+            url: 'https://www.acu.edu.au/',
+            cricosCode: '00004G'
         },
         {
             name: 'James Cook University',
             logo: logos.jcu_logo,
-            url: 'https://www.jcu.edu.au/'
+            url: 'https://www.jcu.edu.au/',
+            cricosCode: '00117J'
         },
         {
             name: 'University of Tasmania',
             logo: logos.university_of_tasmania_logo,
-            url: 'https://www.utas.edu.au/'
+            url: 'https://www.utas.edu.au/',
+            cricosCode: '00586B'
         },
         {
             name: 'Sarina Russo Institute',
             logo: logos.sarina_russo_logo,
-            url: 'https://www.sri.edu.au/'
+            url: 'https://www.sri.edu.au/',
+            cricosCode: '00607B'
+        },
+        {
+            name: 'TAFE Queensland',
+            logo: logos.tq_logo,
+            url: 'https://www.tafeqld.edu.au/',
+            cricosCode: '03020E'
         }
     ]
     
@@ -248,6 +266,11 @@ const VisaMigration = () => {
                                                 <span className="text-sm font-medium text-center text-gray-600">
                                                     {university.name}
                                                 </span>
+                                                { university.cricosCode && (
+                                                    <span className="text-xs font-medium text-center text-gray-600">
+                                                        CRICOS CODE: {university.cricosCode}
+                                                    </span>
+                                                ) }
                                             </a>
                                         </SwiperSlide>
                                     ))

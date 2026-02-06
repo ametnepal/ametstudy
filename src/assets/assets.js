@@ -60,6 +60,7 @@ import university_of_queensland_logo from './Logos/university_of_queensland_logo
 import jcu_logo from './Logos/jcu_logo.png';
 import university_of_tasmania_logo from './Logos/university_of_tasmania_logo.png';
 import sarina_russo_logo from './Logos/sarina_russo_logo.png';
+import tq_logo from './Logos/tq_logo.png';
 
 import deakin_certificate from './Certificates/deakin_certificate.jpeg';
 import griffith_certificate from './Certificates/griffith_certificate.jpeg';
@@ -155,7 +156,8 @@ const logos = {
   university_of_queensland_logo,
   jcu_logo,
   university_of_tasmania_logo,
-  sarina_russo_logo
+  sarina_russo_logo,
+  tq_logo
 }
 
 const certificates = [

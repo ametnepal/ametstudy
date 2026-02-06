@@ -56,7 +56,8 @@ const Home = () => {
         {
             name: 'Bond University',
             logo: logos.bond_logo,
-            url: 'https://www.bond.edu.au/'
+            url: 'https://www.bond.edu.au/',
+            cricosCode: '00017B'
         },
         {
             name: 'AEAS Australia',
@@ -66,47 +67,62 @@ const Home = () => {
         {
             name: 'University of Queensland',
             logo: logos.university_of_queensland_logo,
-            url: 'https://www.uq.edu.au/'
+            url: 'https://www.uq.edu.au/',
+            cricosCode: '00025B'
         },
         {
             name: 'RMIT University',
             logo: logos.RMIT_logo,
-            url: 'https://www.rmit.edu.au/'
+            url: 'https://www.rmit.edu.au/',
+            cricosCode: '00122A'
         },
         {
             name: 'Queensland University of Technology',
             logo: logos.qut_logo,
-            url: 'https://www.qut.edu.au/'
+            url: 'https://www.qut.edu.au/',
+            cricosCode: '00213J'
         },
         {
             name: 'Griffith University',
             logo: logos.griffith_logo,
-            url: 'https://www.griffith.edu.au/'
+            url: 'https://www.griffith.edu.au/',
+            cricosCode: '00233E'
         },
         {
             name: 'Southern Cross University',
             logo: logos.southern_cross_logo,
-            url: 'https://www.scu.edu.au/'
+            url: 'https://www.scu.edu.au/',
+            cricosCode: '01241G'
         },
         {
             name: 'Australian Catholic University',
             logo: logos.acu_logo,
-            url: 'https://www.acu.edu.au/'
+            url: 'https://www.acu.edu.au/',
+            cricosCode: '00004G'
         },
         {
             name: 'James Cook University',
             logo: logos.jcu_logo,
-            url: 'https://www.jcu.edu.au/'
+            url: 'https://www.jcu.edu.au/',
+            cricosCode: '00117J'
         },
         {
             name: 'University of Tasmania',
             logo: logos.university_of_tasmania_logo,
-            url: 'https://www.utas.edu.au/'
+            url: 'https://www.utas.edu.au/',
+            cricosCode: '00586B'
         },
         {
             name: 'Sarina Russo Institute',
             logo: logos.sarina_russo_logo,
-            url: 'https://www.sri.edu.au/'
+            url: 'https://www.sri.edu.au/',
+            cricosCode: '00607B'
+        },
+        {
+            name: 'TAFE Queensland',
+            logo: logos.tq_logo,
+            url: 'https://www.tafeqld.edu.au/',
+            cricosCode: '03020E'
         }
     ]
 
@@ -525,6 +541,11 @@ const Home = () => {
                                                 <span className="text-sm font-medium text-center text-gray-600">
                                                     {university.name}
                                                 </span>
+                                                { university.cricosCode && (
+                                                    <span className="text-xs font-medium text-center text-gray-600">
+                                                        CRICOS CODE: {university.cricosCode}
+                                                    </span>
+                                                ) }
                                             </a>
                                         </SwiperSlide>
                                     ))
